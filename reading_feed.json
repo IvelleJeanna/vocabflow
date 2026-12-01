@@ -1,7 +1,127 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-11-30T02:27:58Z",
+  "generated_at": "2026-12-01T03:18:53Z",
   "items": [
+    {
+      "title": "Hunger Games Prequel Leads North American Box Office Again",
+      "topic": "Culture",
+      "summary": "The film is popular in the United States and Canada.",
+      "date_published": "2026-11-30T19:09:00+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/hunger-games-prequel-second-weekend-box-office-november-2026/level-1/",
+        "2": "https://newsbylevels.com/news/hunger-games-prequel-second-weekend-box-office-november-2026/level-2/",
+        "3": "https://newsbylevels.com/news/hunger-games-prequel-second-weekend-box-office-november-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Meta Must Simplify EU Reporting and Appeals on Facebook and Instagram",
+      "topic": "Technology",
+      "summary": "Facebook and Instagram will change some reporting tools.",
+      "date_published": "2026-11-30T19:08:58+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/meta-eu-facebook-instagram-reporting-appeals-november-2026/level-1/",
+        "2": "https://newsbylevels.com/news/meta-eu-facebook-instagram-reporting-appeals-november-2026/level-2/",
+        "3": "https://newsbylevels.com/news/meta-eu-facebook-instagram-reporting-appeals-november-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Italy Beats Spain to Win Fourth Straight Davis Cup",
+      "topic": "Sports",
+      "summary": "Italy beat Spain in a team tennis final.",
+      "date_published": "2026-11-30T19:08:56+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/italy-spain-fourth-straight-davis-cup-november-2026/level-1/",
+        "2": "https://newsbylevels.com/news/italy-spain-fourth-straight-davis-cup-november-2026/level-2/",
+        "3": "https://newsbylevels.com/news/italy-spain-fourth-straight-davis-cup-november-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Congo Reports More Than 6,000 Ebola Deaths",
+      "topic": "Health",
+      "summary": "The government has reported more than 6,000 deaths in the outbreak.",
+      "date_published": "2026-11-30T19:08:54+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/congo-ebola-6025-deaths-health-center-november-2026/level-1/",
+        "2": "https://newsbylevels.com/news/congo-ebola-6025-deaths-health-center-november-2026/level-2/",
+        "3": "https://newsbylevels.com/news/congo-ebola-6025-deaths-health-center-november-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Pakistani Astronaut Returns After Visit to Chinese Space Station",
+      "topic": "World",
+      "summary": "Muhammad Zeeshan Ali has come home after a visit to China’s space station.",
+      "date_published": "2026-11-30T19:08:52+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/pakistani-astronaut-ali-returns-tiangong-november-2026/level-1/",
+        "2": "https://newsbylevels.com/news/pakistani-astronaut-ali-returns-tiangong-november-2026/level-2/",
+        "3": "https://newsbylevels.com/news/pakistani-astronaut-ali-returns-tiangong-november-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Ancient Elephant Coin Found at Farm Site in Israel",
+      "topic": "Culture",
+      "summary": "The coin was found at an ancient farm site in Israel.",
+      "date_published": "2026-11-30T17:35:19+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/ness-ziona-antiochus-elephant-coin-farm-november-2026/level-1/",
+        "2": "https://newsbylevels.com/news/ness-ziona-antiochus-elephant-coin-farm-november-2026/level-2/",
+        "3": "https://newsbylevels.com/news/ness-ziona-antiochus-elephant-coin-farm-november-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Five Rescued Baobabs Replanted in South Africa",
+      "topic": "Environment",
+      "summary": "The trees were moved to a South African nature reserve.",
+      "date_published": "2026-11-30T17:35:18+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/south-africa-five-rescued-baobab-trees-replanted-november-2026/level-1/",
+        "2": "https://newsbylevels.com/news/south-africa-five-rescued-baobab-trees-replanted-november-2026/level-2/",
+        "3": "https://newsbylevels.com/news/south-africa-five-rescued-baobab-trees-replanted-november-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Spanish Prime Minister Leaves Party Leadership After Election",
+      "topic": "World",
+      "summary": "Pedro Sánchez made his decision after an election.",
+      "date_published": "2026-11-30T17:35:16+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/spain-sanchez-socialist-party-leadership-election-november-2026/level-1/",
+        "2": "https://newsbylevels.com/news/spain-sanchez-socialist-party-leadership-election-november-2026/level-2/",
+        "3": "https://newsbylevels.com/news/spain-sanchez-socialist-party-leadership-election-november-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Artificial Light Changes Activity of Genes in Bats",
+      "topic": "Science",
+      "summary": "Researchers studied bats near a barn in England.",
+      "date_published": "2026-11-30T17:35:14+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/artificial-light-bat-genes-exeter-november-2026/level-1/",
+        "2": "https://newsbylevels.com/news/artificial-light-bat-genes-exeter-november-2026/level-2/",
+        "3": "https://newsbylevels.com/news/artificial-light-bat-genes-exeter-november-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Spacecraft Carries Food and Experiments Toward Space Station",
+      "topic": "Science",
+      "summary": "A spacecraft is carrying supplies to people on the space station.",
+      "date_published": "2026-11-30T17:35:13+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/cygnus-xl-cargo-food-science-space-station-november-2026/level-1/",
+        "2": "https://newsbylevels.com/news/cygnus-xl-cargo-food-science-space-station-november-2026/level-2/",
+        "3": "https://newsbylevels.com/news/cygnus-xl-cargo-food-science-space-station-november-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "Zelenskyy Asks US to Put More Pressure on Putin",
       "topic": "World",
@@ -119,126 +239,6 @@
         "1": "https://newsbylevels.com/news/new-zealand-election-final-count-no-majority-november-2026/level-1/",
         "2": "https://newsbylevels.com/news/new-zealand-election-final-count-no-majority-november-2026/level-2/",
         "3": "https://newsbylevels.com/news/new-zealand-election-final-count-no-majority-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Tate Liverpool Sets an Autumn 2027 Reopening",
-      "topic": "Culture",
-      "summary": "The art gallery will return with a Surrealism show.",
-      "date_published": "2026-11-26T19:08:08+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/tate-liverpool-reopening-surrealism-autumn-2027-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/tate-liverpool-reopening-surrealism-autumn-2027-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/tate-liverpool-reopening-surrealism-autumn-2027-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Waterstones Names London Falling Its Book of the Year",
-      "topic": "Culture",
-      "summary": "Waterstones chose a book about a real family.",
-      "date_published": "2026-11-26T19:08:07+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/london-falling-waterstones-book-of-the-year-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/london-falling-waterstones-book-of-the-year-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/london-falling-waterstones-book-of-the-year-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Met Office Data Now Powers BBC Weather Forecasts",
-      "topic": "World",
-      "summary": "The weather partnership started on November 26.",
-      "date_published": "2026-11-26T19:08:05+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/met-office-bbc-weather-partnership-launch-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/met-office-bbc-weather-partnership-launch-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/met-office-bbc-weather-partnership-launch-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Colorado State Beats Clemson With the Last Shot in Maui",
-      "topic": "Sports",
-      "summary": "Jojo McIver scores just as time runs out.",
-      "date_published": "2026-11-26T19:04:38+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/mciver-colorado-state-clemson-maui-buzzer-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/mciver-colorado-state-clemson-maui-buzzer-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/mciver-colorado-state-clemson-maui-buzzer-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Hera Images Reveal a Wide Crater on Dimorphos",
-      "topic": "Science",
-      "summary": "The crater stretches across one side of Dimorphos.",
-      "date_published": "2026-11-26T19:04:36+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/hera-dimorphos-dart-impact-crater-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/hera-dimorphos-dart-impact-crater-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/hera-dimorphos-dart-impact-crater-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "New York Moves Macy’s Thanksgiving Parade to Saturday",
-      "topic": "Culture",
-      "summary": "A storm is expected on Thursday.",
-      "date_published": "2026-11-26T13:01:27+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/macys-thanksgiving-parade-moved-to-saturday-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/macys-thanksgiving-parade-moved-to-saturday-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/macys-thanksgiving-parade-moved-to-saturday-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Pakistani Astronaut Zeeshan Ali Enters China’s Tiangong Station",
-      "topic": "World",
-      "summary": "Zeeshan Ali arrived with two astronauts from China.",
-      "date_published": "2026-11-25T19:09:21+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/pakistani-astronaut-ali-enters-tiangong-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/pakistani-astronaut-ali-enters-tiangong-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/pakistani-astronaut-ali-enters-tiangong-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "An Underwater Eruption Adds Land to Iwo Jima",
-      "topic": "Science",
-      "summary": "New land joined a beach on Iwo Jima.",
-      "date_published": "2026-11-25T13:56:45+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/iwo-jima-eruption-adds-land-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/iwo-jima-eruption-adds-land-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/iwo-jima-eruption-adds-land-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Rescuers Bring Three Sheep to Safety in Iceland",
-      "topic": "World",
-      "summary": "Two young sheep rode in a small boat.",
-      "date_published": "2026-11-24T21:05:22+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/iceland-rescuers-kayak-save-three-sheep-hamarsa-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/iceland-rescuers-kayak-save-three-sheep-hamarsa-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/iceland-rescuers-kayak-save-three-sheep-hamarsa-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "FIFA Names Hosts for the 2031 and 2035 Women’s World Cups",
-      "topic": "Sport",
-      "summary": "The 2031 and 2035 games will take place in different countries.",
-      "date_published": "2026-11-24T13:05:44+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/fifa-womens-world-cup-hosts-2031-2035-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/fifa-womens-world-cup-hosts-2031-2035-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/fifa-womens-world-cup-hosts-2031-2035-november-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
