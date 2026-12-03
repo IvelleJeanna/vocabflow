@@ -1,7 +1,127 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-02T03:29:05Z",
+  "generated_at": "2026-12-03T03:45:22Z",
   "items": [
+    {
+      "title": "El Niño Forecast Warns of Extreme Heat Across Thousands of Species",
+      "topic": "Nature",
+      "summary": "A forecast looks at the possible effects of El Niño on animals.",
+      "date_published": "2026-12-02T19:00:24+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/el-nino-forecast-4000-vertebrate-species-heat-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/el-nino-forecast-4000-vertebrate-species-heat-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/el-nino-forecast-4000-vertebrate-species-heat-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Company Introduces Two Gene-Edited Wolf Pups",
+      "topic": "Science",
+      "summary": "The animals were made to look like an animal that died out long ago.",
+      "date_published": "2026-12-02T19:00:22+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/colossal-two-gene-edited-wolf-pups-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/colossal-two-gene-edited-wolf-pups-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/colossal-two-gene-edited-wolf-pups-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Google Expands Sign-to-Text and Tap-to-Share on Android",
+      "topic": "Technology",
+      "summary": "Google is adding tools for sharing and writing on some phones.",
+      "date_published": "2026-12-02T19:00:20+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/google-android-sign-to-text-tap-share-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/google-android-sign-to-text-tap-share-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/google-android-sign-to-text-tap-share-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "UNESCO Recognises Palestinian Sesame Bread Tradition",
+      "topic": "Culture",
+      "summary": "Ka’ak Al-Quds is a bread covered with sesame seeds.",
+      "date_published": "2026-12-02T19:00:18+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/unesco-recognises-kaak-al-quds-bread-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/unesco-recognises-kaak-al-quds-bread-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/unesco-recognises-kaak-al-quds-bread-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Major League Baseball Locks Out Players as Contract Expires",
+      "topic": "Sport",
+      "summary": "Major League Baseball and its players do not have a new agreement.",
+      "date_published": "2026-12-02T19:00:16+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/major-league-baseball-lockout-contract-salary-cap-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/major-league-baseball-lockout-contract-salary-cap-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/major-league-baseball-lockout-contract-salary-cap-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Global Battery Pack Prices Rise 5% in 2026, Survey Finds",
+      "topic": "Technology",
+      "summary": "A research group found a rise in average battery pack prices around the world.",
+      "date_published": "2026-12-02T14:11:37+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/battery-pack-prices-rise-survey-bloombergnef-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/battery-pack-prices-rise-survey-bloombergnef-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/battery-pack-prices-rise-survey-bloombergnef-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Vienna Exhibition Shows Portrait Attributed to Bernini",
+      "topic": "Culture",
+      "summary": "A museum says an Italian artist may have painted the picture.",
+      "date_published": "2026-12-02T14:11:35+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/vienna-bernini-old-man-portrait-exhibition-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/vienna-bernini-old-man-portrait-exhibition-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/vienna-bernini-old-man-portrait-exhibition-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Investor Warren Buffett Dies at 96",
+      "topic": "Business",
+      "summary": "His company says the American investor died on December 1.",
+      "date_published": "2026-12-02T14:11:34+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/warren-buffett-berkshire-hathaway-dies-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/warren-buffett-berkshire-hathaway-dies-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/warren-buffett-berkshire-hathaway-dies-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Gaia Releases New Map of Nearly Two Billion Stars",
+      "topic": "Science",
+      "summary": "A European space mission has released new information about stars.",
+      "date_published": "2026-12-02T14:11:32+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/gaia-fourth-data-release-milky-way-map-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/gaia-fourth-data-release-milky-way-map-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/gaia-fourth-data-release-milky-way-map-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Southern California Storm Floods Roads and Prompts Rescues",
+      "topic": "World",
+      "summary": "Rescue workers helped people trapped by water near Los Angeles.",
+      "date_published": "2026-12-02T14:11:31+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/southern-california-storm-floods-river-rescues-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/southern-california-storm-floods-river-rescues-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/southern-california-storm-floods-river-rescues-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "MeerKAT Search Finds No Credible Alien Technology Signals",
       "topic": "Science",
@@ -119,126 +239,6 @@
         "1": "https://newsbylevels.com/news/pakistani-astronaut-ali-returns-tiangong-november-2026/level-1/",
         "2": "https://newsbylevels.com/news/pakistani-astronaut-ali-returns-tiangong-november-2026/level-2/",
         "3": "https://newsbylevels.com/news/pakistani-astronaut-ali-returns-tiangong-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Ancient Elephant Coin Found at Farm Site in Israel",
-      "topic": "Culture",
-      "summary": "The coin was found at an ancient farm site in Israel.",
-      "date_published": "2026-11-30T17:35:19+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/ness-ziona-antiochus-elephant-coin-farm-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/ness-ziona-antiochus-elephant-coin-farm-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/ness-ziona-antiochus-elephant-coin-farm-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Five Rescued Baobabs Replanted in South Africa",
-      "topic": "Environment",
-      "summary": "The trees were moved to a South African nature reserve.",
-      "date_published": "2026-11-30T17:35:18+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/south-africa-five-rescued-baobab-trees-replanted-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/south-africa-five-rescued-baobab-trees-replanted-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/south-africa-five-rescued-baobab-trees-replanted-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Spanish Prime Minister Leaves Party Leadership After Election",
-      "topic": "World",
-      "summary": "Pedro Sánchez made his decision after an election.",
-      "date_published": "2026-11-30T17:35:16+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/spain-sanchez-socialist-party-leadership-election-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/spain-sanchez-socialist-party-leadership-election-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/spain-sanchez-socialist-party-leadership-election-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Artificial Light Changes Activity of Genes in Bats",
-      "topic": "Science",
-      "summary": "Researchers studied bats near a barn in England.",
-      "date_published": "2026-11-30T17:35:14+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/artificial-light-bat-genes-exeter-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/artificial-light-bat-genes-exeter-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/artificial-light-bat-genes-exeter-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Spacecraft Carries Food and Experiments Toward Space Station",
-      "topic": "Science",
-      "summary": "A spacecraft is carrying supplies to people on the space station.",
-      "date_published": "2026-11-30T17:35:13+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/cygnus-xl-cargo-food-science-space-station-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/cygnus-xl-cargo-food-science-space-station-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/cygnus-xl-cargo-food-science-space-station-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Zelenskyy Asks US to Put More Pressure on Putin",
-      "topic": "World",
-      "summary": "Volodymyr Zelenskyy spoke to the BBC.",
-      "date_published": "2026-11-27T21:04:11+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/zelenskyy-calls-us-pressure-putin-bbc-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/zelenskyy-calls-us-pressure-putin-bbc-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/zelenskyy-calls-us-pressure-putin-bbc-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "London Museum Prepares to Open in an Old Market",
-      "topic": "Culture",
-      "summary": "The museum plans to open on Saturday.",
-      "date_published": "2026-11-27T21:04:09+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/london-museum-smithfield-opening-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/london-museum-smithfield-opening-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/london-museum-smithfield-opening-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Birds Respond More to Calls From Different Species",
-      "topic": "Science",
-      "summary": "Scientists played bird calls in a study in China.",
-      "date_published": "2026-11-27T21:04:07+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/bird-species-diversity-predator-calls-study-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/bird-species-diversity-predator-calls-study-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/bird-species-diversity-predator-calls-study-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Antarctic Deep-Sea Worm Named After Dolly Parton",
-      "topic": "Science",
-      "summary": "Scientists named a small sea animal after the singer.",
-      "date_published": "2026-11-27T21:04:06+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/antarctic-deep-sea-worm-dolly-parton-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/antarctic-deep-sea-worm-dolly-parton-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/antarctic-deep-sea-worm-dolly-parton-november-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Japan Park Confirms Rare Penguin Chick Was Born Through Assisted Breeding",
-      "topic": "Environment",
-      "summary": "A test has shown how the young penguin was born.",
-      "date_published": "2026-11-27T21:04:04+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/japan-northern-rockhopper-penguin-assisted-breeding-november-2026/level-1/",
-        "2": "https://newsbylevels.com/news/japan-northern-rockhopper-penguin-assisted-breeding-november-2026/level-2/",
-        "3": "https://newsbylevels.com/news/japan-northern-rockhopper-penguin-assisted-breeding-november-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
