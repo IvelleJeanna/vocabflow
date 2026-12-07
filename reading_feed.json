@@ -1,7 +1,127 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-06T02:20:53Z",
+  "generated_at": "2026-12-07T02:26:05Z",
   "items": [
+    {
+      "title": "Emre Sakçı Wins World Short-Course Swimming Gold",
+      "topic": "Sport",
+      "summary": "The Turkish swimmer came first in a race in Beijing.",
+      "date_published": "2026-12-06T19:04:39+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/emre-sakci-world-short-course-breaststroke-gold-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/emre-sakci-world-short-course-breaststroke-gold-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/emre-sakci-world-short-course-breaststroke-gold-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "China Says Tianwen-2 Collected Its First Asteroid Sample",
+      "topic": "Science",
+      "summary": "China says Tianwen-2 took a sample from a space rock.",
+      "date_published": "2026-12-06T19:04:38+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/tianwen-2-asteroid-first-sample-kamo-oalewa-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/tianwen-2-asteroid-first-sample-kamo-oalewa-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/tianwen-2-asteroid-first-sample-kamo-oalewa-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Bad Bunny Tops Spotify Global Artist List for a Fifth Time",
+      "topic": "Culture",
+      "summary": "Spotify named Bad Bunny its most-streamed artist in the world.",
+      "date_published": "2026-12-06T19:04:36+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/bad-bunny-fifth-spotify-global-top-artist-wrapped-2026/level-1/",
+        "2": "https://newsbylevels.com/news/bad-bunny-fifth-spotify-global-top-artist-wrapped-2026/level-2/",
+        "3": "https://newsbylevels.com/news/bad-bunny-fifth-spotify-global-top-artist-wrapped-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Young Chimpanzees Watch Others Groom, Study Finds",
+      "topic": "Science",
+      "summary": "A study looked at how young chimpanzees watch animals in their group.",
+      "date_published": "2026-12-06T19:04:35+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/young-chimpanzees-watch-grooming-social-learning-uganda-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/young-chimpanzees-watch-grooming-social-learning-uganda-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/young-chimpanzees-watch-grooming-social-learning-uganda-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Gambians Vote With Marbles in Presidential Election",
+      "topic": "World",
+      "summary": "People used small glass balls to vote for a president.",
+      "date_published": "2026-12-06T19:04:34+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/gambia-presidential-election-marble-voting-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/gambia-presidential-election-marble-voting-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/gambia-presidential-election-marble-voting-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Agnes Ngetich Wins Her First Marathon in Valencia",
+      "topic": "Sport",
+      "summary": "Agnes Ngetich won her first marathon in Spain.",
+      "date_published": "2026-12-06T14:58:41+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/ngetich-deriba-win-valencia-marathon-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/ngetich-deriba-win-valencia-marathon-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/ngetich-deriba-win-valencia-marathon-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Teams Search for Tiger After Escape Near Chennai",
+      "topic": "World",
+      "summary": "A tiger left its enclosure near Chennai. Teams are looking for it.",
+      "date_published": "2026-12-06T14:58:40+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/tiger-escape-vandalur-zoo-search-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/tiger-escape-vandalur-zoo-search-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/tiger-escape-vandalur-zoo-search-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Copenhagen Opens Public Water Centre With Ten Pools",
+      "topic": "World",
+      "summary": "The Danish capital has opened a centre with ten pools.",
+      "date_published": "2026-12-06T14:58:38+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/copenhagen-kai-water-culture-house-opens-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/copenhagen-kai-water-culture-house-opens-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/copenhagen-kai-water-culture-house-opens-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "King Charles and Technology Leaders Present AI Principles",
+      "topic": "Technology",
+      "summary": "The group presented principles for developing artificial intelligence.",
+      "date_published": "2026-12-06T14:58:37+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/king-charles-technology-leaders-ai-principles-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/king-charles-technology-leaders-ai-principles-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/king-charles-technology-leaders-ai-principles-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Researchers Record Rare Deep-Sea Anglerfish Feeding",
+      "topic": "Science",
+      "summary": "Researchers watched an anglerfish eat on a research ship.",
+      "date_published": "2026-12-06T14:58:36+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/deep-sea-anglerfish-feeding-video-namibia-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/deep-sea-anglerfish-feeding-video-namibia-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/deep-sea-anglerfish-feeding-video-namibia-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "French City Opens Automated Shuttle Route to Passengers",
       "topic": "Technology",
@@ -119,126 +239,6 @@
         "1": "https://newsbylevels.com/news/cliff-richard-oldest-male-number-one-album-december-2026/level-1/",
         "2": "https://newsbylevels.com/news/cliff-richard-oldest-male-number-one-album-december-2026/level-2/",
         "3": "https://newsbylevels.com/news/cliff-richard-oldest-male-number-one-album-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "UNESCO Recognises Chinese Food Traditions as Living Heritage",
-      "topic": "Culture",
-      "summary": "UNESCO recognised ways of making and sharing food.",
-      "date_published": "2026-12-04T19:01:09+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/unesco-recognises-chinese-cuisine-living-heritage-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/unesco-recognises-chinese-cuisine-living-heritage-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/unesco-recognises-chinese-cuisine-living-heritage-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Klay Thompson Moves to Third on NBA Career Three-Point List",
-      "topic": "Sport",
-      "summary": "The Miami player passed Ray Allen on an NBA list.",
-      "date_published": "2026-12-04T19:01:07+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/klay-thompson-third-nba-career-three-pointers-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/klay-thompson-third-nba-career-three-pointers-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/klay-thompson-third-nba-career-three-pointers-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Water-Driven Robot Hand Works Through a 50-Metre Tube",
-      "topic": "Technology",
-      "summary": "Researchers built a hand that works through a long tube.",
-      "date_published": "2026-12-04T19:01:06+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/water-driven-robot-hand-long-tube-japan-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/water-driven-robot-hand-long-tube-japan-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/water-driven-robot-hand-long-tube-japan-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Senegal Opens Dakar Plant to Turn Seawater Into Drinking Water",
-      "topic": "World",
-      "summary": "The plant takes salt out of seawater to help supply Senegal’s capital.",
-      "date_published": "2026-12-04T19:01:05+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/senegal-dakar-mamelles-seawater-desalination-plant-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/senegal-dakar-mamelles-seawater-desalination-plant-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/senegal-dakar-mamelles-seawater-desalination-plant-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Japan Court Recognises Overseas Marriage of Same-Sex Couple",
-      "topic": "World",
-      "summary": "The two women married in France and asked for their marriage to be recorded in Japan.",
-      "date_published": "2026-12-04T19:01:04+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/japan-family-court-recognises-overseas-same-sex-marriage-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/japan-family-court-recognises-overseas-same-sex-marriage-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/japan-family-court-recognises-overseas-same-sex-marriage-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Scientists Trace Young Squid Brain Cells to Organs Outside the Brain",
-      "topic": "Science",
-      "summary": "Scientists found where some new brain cells begin.",
-      "date_published": "2026-12-04T13:05:33+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/squid-brain-cells-outside-brain-organs-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/squid-brain-cells-outside-brain-organs-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/squid-brain-cells-outside-brain-organs-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Vin Diesel Says Michael Caine Filmed Scene for New Movie",
-      "topic": "Culture",
-      "summary": "Vin Diesel says Michael Caine filmed part of a new movie before he died.",
-      "date_published": "2026-12-04T13:05:32+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/michael-caine-vin-diesel-last-witch-hunter-scene-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/michael-caine-vin-diesel-last-witch-hunter-scene-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/michael-caine-vin-diesel-last-witch-hunter-scene-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Ancient Wallaby Bones Suggest Early Sea Journeys With Animals",
-      "topic": "Science",
-      "summary": "Old bones on an Indonesian island give scientists a clue.",
-      "date_published": "2026-12-04T13:05:31+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/wallaby-bones-fordata-early-sea-journeys-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/wallaby-bones-fordata-early-sea-journeys-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/wallaby-bones-fordata-early-sea-journeys-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Sei Whale Shows Signs of Recovery After Hunting Protections",
-      "topic": "Science",
-      "summary": "There may now be more sei whales, but they still need protection.",
-      "date_published": "2026-12-04T13:05:30+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/sei-whale-vulnerable-red-list-recovery-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/sei-whale-vulnerable-red-list-recovery-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/sei-whale-vulnerable-red-list-recovery-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Europa Clipper Uses Earth's Gravity on Journey to Jupiter",
-      "topic": "Science",
-      "summary": "Europa Clipper used Earth's gravity to help it travel farther into space.",
-      "date_published": "2026-12-04T13:05:29+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/europa-clipper-earth-flyby-gravity-assist-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/europa-clipper-earth-flyby-gravity-assist-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/europa-clipper-earth-flyby-gravity-assist-december-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
