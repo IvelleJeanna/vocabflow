@@ -1,7 +1,127 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-07T02:26:05Z",
+  "generated_at": "2026-12-08T02:27:31Z",
   "items": [
+    {
+      "title": "Alex Dunne Becomes Ireland’s First Formula 2 Champion",
+      "topic": "Sport",
+      "summary": "Dunne is the first driver from Ireland to win the Formula 2 title.",
+      "date_published": "2026-12-07T19:00:17+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/alex-dunne-first-irish-formula-two-title-abu-dhabi-2026/level-1/",
+        "2": "https://newsbylevels.com/news/alex-dunne-first-irish-formula-two-title-abu-dhabi-2026/level-2/",
+        "3": "https://newsbylevels.com/news/alex-dunne-first-irish-formula-two-title-abu-dhabi-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Passenger Trains Return Between Kampala and Jinja",
+      "topic": "World",
+      "summary": "Passengers can take a weekend train between Kampala and Jinja again.",
+      "date_published": "2026-12-07T19:00:15+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/kampala-jinja-weekend-passenger-train-returns-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/kampala-jinja-weekend-passenger-train-returns-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/kampala-jinja-weekend-passenger-train-returns-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Webb Finds Clues to How Hot Jupiters Grew",
+      "topic": "Science",
+      "summary": "Light from seven worlds gives scientists a clue about what went into them.",
+      "date_published": "2026-12-07T19:00:14+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/webb-hot-jupiters-rock-ice-origins-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/webb-hot-jupiters-rock-ice-origins-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/webb-hot-jupiters-rock-ice-origins-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Meta Reports 1.5 Million Australian Account Restrictions Under Age Rule",
+      "topic": "Technology",
+      "summary": "Meta says it blocked access to more than 1.5 million accounts.",
+      "date_published": "2026-12-07T19:00:12+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/meta-australia-under-16-account-restrictions-first-year-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/meta-australia-under-16-account-restrictions-first-year-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/meta-australia-under-16-account-restrictions-first-year-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Icy Streets Disrupt Classes Across Parts of Serbia",
+      "topic": "World",
+      "summary": "Some students had no classes on Monday. Others studied online.",
+      "date_published": "2026-12-07T19:00:11+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/serbia-ice-school-classes-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/serbia-ice-school-classes-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/serbia-ice-school-classes-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Judd Trump Wins Third UK Snooker Championship",
+      "topic": "Sport",
+      "summary": "Trump beat Wu Yize in a final in England.",
+      "date_published": "2026-12-07T13:01:56+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/judd-trump-third-uk-snooker-championship-wu-yize-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/judd-trump-third-uk-snooker-championship-wu-yize-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/judd-trump-third-uk-snooker-championship-wu-yize-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Ancient Shell Site in China Offers Clues to Coastal Life",
+      "topic": "History",
+      "summary": "Researchers have announced an ancient site near Ningbo.",
+      "date_published": "2026-12-07T13:01:55+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/yunhu-ancient-coastal-shell-site-ningbo-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/yunhu-ancient-coastal-shell-site-ningbo-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/yunhu-ancient-coastal-shell-site-ningbo-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "LG Battery Maker Restarts Some Plants After Cyberattack",
+      "topic": "Technology",
+      "summary": "LG Energy Solution says some factories have opened again.",
+      "date_published": "2026-12-07T13:01:54+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/lg-energy-solution-battery-plants-cyberattack-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/lg-energy-solution-battery-plants-cyberattack-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/lg-energy-solution-battery-plants-cyberattack-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Researchers Build Rolling Robot From Food Materials",
+      "topic": "Technology",
+      "summary": "Scientists built a small rolling robot using food materials.",
+      "date_published": "2026-12-07T13:01:53+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/edible-cookie-gelatin-robot-rolls-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/edible-cookie-gelatin-robot-rolls-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/edible-cookie-gelatin-robot-rolls-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Thailand Opens No-Confidence Debate on Prime Minister and Ministers",
+      "topic": "World",
+      "summary": "Thai lawmakers are discussing their prime minister and other ministers.",
+      "date_published": "2026-12-07T13:01:51+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/thailand-parliament-no-confidence-debate-anutin-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/thailand-parliament-no-confidence-debate-anutin-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/thailand-parliament-no-confidence-debate-anutin-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "Emre Sakçı Wins World Short-Course Swimming Gold",
       "topic": "Sport",
@@ -119,126 +239,6 @@
         "1": "https://newsbylevels.com/news/deep-sea-anglerfish-feeding-video-namibia-december-2026/level-1/",
         "2": "https://newsbylevels.com/news/deep-sea-anglerfish-feeding-video-namibia-december-2026/level-2/",
         "3": "https://newsbylevels.com/news/deep-sea-anglerfish-feeding-video-namibia-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "French City Opens Automated Shuttle Route to Passengers",
-      "topic": "Technology",
-      "summary": "A French city has opened a route for automated minibuses.",
-      "date_published": "2026-12-05T19:00:24+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/chateauroux-automated-electric-shuttles-passengers-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/chateauroux-automated-electric-shuttles-passengers-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/chateauroux-automated-electric-shuttles-passengers-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "NASA Astronaut Prepared Marathon Run From Space Station",
-      "topic": "Science",
-      "summary": "Anil Menon planned to run on a machine aboard the space station.",
-      "date_published": "2026-12-05T19:00:22+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/anil-menon-space-station-memphis-marathon-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/anil-menon-space-station-memphis-marathon-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/anil-menon-space-station-memphis-marathon-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Three Uccello Battle Paintings Reunite in Florence",
-      "topic": "Culture",
-      "summary": "Three old paintings are together in an exhibition in Italy.",
-      "date_published": "2026-12-05T19:00:21+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/uccello-battle-san-romano-paintings-reunited-florence-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/uccello-battle-san-romano-paintings-reunited-florence-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/uccello-battle-san-romano-paintings-reunited-florence-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Scientists Test a Natural Lure for Coral-Eating Starfish",
-      "topic": "Science",
-      "summary": "A natural signal drew a wild starfish towards a device on an Australian reef.",
-      "date_published": "2026-12-05T19:00:20+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/great-barrier-reef-starfish-natural-lure-field-trial-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/great-barrier-reef-starfish-natural-lure-field-trial-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/great-barrier-reef-starfish-natural-lure-field-trial-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Australian Court Finds Woolworths Discount Claims Misleading",
-      "topic": "World",
-      "summary": "An Australian court looked at price labels in Woolworths shops.",
-      "date_published": "2026-12-05T19:00:19+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/australia-woolworths-prices-dropped-discounts-court-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/australia-woolworths-prices-dropped-discounts-court-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/australia-woolworths-prices-dropped-discounts-court-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Beverley Charity Opens Toy Sale for Families and Children",
-      "topic": "World",
-      "summary": "The charity plans three Saturday sales before Christmas.",
-      "date_published": "2026-12-05T14:22:33+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/beverley-jacobs-well-charity-toy-sale-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/beverley-jacobs-well-charity-toy-sale-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/beverley-jacobs-well-charity-toy-sale-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Ten Crew Members Rescued From Cargo Ship Near Istanbul",
-      "topic": "World",
-      "summary": "A cargo ship ran aground near Kilyos during a storm.",
-      "date_published": "2026-12-05T14:22:32+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/alya-beren-ten-crew-rescued-kilyos-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/alya-beren-ten-crew-rescued-kilyos-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/alya-beren-ten-crew-rescued-kilyos-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Researchers Report More Common Dolphin Sightings in Scotland",
-      "topic": "Science",
-      "summary": "Researchers recorded common dolphins more often than when their monitoring began.",
-      "date_published": "2026-12-05T14:22:30+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/hebrides-common-dolphin-sightings-research-report-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/hebrides-common-dolphin-sightings-research-report-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/hebrides-common-dolphin-sightings-research-report-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "National Trust Buys Land Near Dorset’s Jurassic Coast",
-      "topic": "World",
-      "summary": "The National Trust plans to help nature on land in southern England.",
-      "date_published": "2026-12-05T14:22:29+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/national-trust-lower-hogchester-jurassic-coast-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/national-trust-lower-hogchester-jurassic-coast-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/national-trust-lower-hogchester-jurassic-coast-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Cliff Richard Tops UK Album Chart at 86",
-      "topic": "Culture",
-      "summary": "Cliff Richard has a new number one album in Britain.",
-      "date_published": "2026-12-05T14:22:28+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/cliff-richard-oldest-male-number-one-album-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/cliff-richard-oldest-male-number-one-album-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/cliff-richard-oldest-male-number-one-album-december-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
