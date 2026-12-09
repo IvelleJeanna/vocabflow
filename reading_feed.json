@@ -1,7 +1,127 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-08T02:27:31Z",
+  "generated_at": "2026-12-09T02:25:49Z",
   "items": [
+    {
+      "title": "Bloomsbury Receives Its First Payment in AI Books Case",
+      "topic": "Business",
+      "summary": "Bloomsbury received money after a court case about books.",
+      "date_published": "2026-12-08T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/bloomsbury-first-payment-anthropic-books-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/bloomsbury-first-payment-anthropic-books-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/bloomsbury-first-payment-anthropic-books-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Six New Windows Bring Modern Art Into Notre Dame",
+      "topic": "Culture",
+      "summary": "An artist and a workshop made new windows for a famous church in Paris.",
+      "date_published": "2026-12-08T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/notre-dame-six-new-windows-paris-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/notre-dame-six-new-windows-paris-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/notre-dame-six-new-windows-paris-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A California Launch Starts OneWeb’s Satellite Renewal",
+      "topic": "Technology",
+      "summary": "A rocket left California with new satellites for an internet network.",
+      "date_published": "2026-12-08T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/oneweb-first-32-renewal-satellites-california-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/oneweb-first-32-renewal-satellites-california-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/oneweb-first-32-renewal-satellites-california-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "An Opera Returns to Its First Stage in Milan",
+      "topic": "Culture",
+      "summary": "A theatre in Milan began its season with an opera called Otello.",
+      "date_published": "2026-12-08T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/otello-returns-to-la-scala-milan-season-opening-2026/level-1/",
+        "2": "https://newsbylevels.com/news/otello-returns-to-la-scala-milan-season-opening-2026/level-2/",
+        "3": "https://newsbylevels.com/news/otello-returns-to-la-scala-milan-season-opening-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "UN Appeal Sets a Goal of Helping 148 Million People",
+      "topic": "World",
+      "summary": "The UN wants to help people who need food, water and other support.",
+      "date_published": "2026-12-08T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/un-requests-funds-for-aid-in-41-countries-2027/level-1/",
+        "2": "https://newsbylevels.com/news/un-requests-funds-for-aid-in-41-countries-2027/level-2/",
+        "3": "https://newsbylevels.com/news/un-requests-funds-for-aid-in-41-countries-2027/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Senegal and the UAE Put Water and Sanitation on the Agenda in Abu Dhabi",
+      "topic": "World",
+      "summary": "Two countries are hosting a meeting in Abu Dhabi.",
+      "date_published": "2026-12-08T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/abu-dhabi-un-water-conference-programme-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/abu-dhabi-un-water-conference-programme-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/abu-dhabi-un-water-conference-programme-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Sydney Roosters Sign Charlotte Caslick for 2027",
+      "topic": "Sport",
+      "summary": "An Australian rugby player is coming back to her old team.",
+      "date_published": "2026-12-08T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/charlotte-caslick-sydney-roosters-return-2027/level-1/",
+        "2": "https://newsbylevels.com/news/charlotte-caslick-sydney-roosters-return-2027/level-2/",
+        "3": "https://newsbylevels.com/news/charlotte-caslick-sydney-roosters-return-2027/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "World Aviation Body Sets Out Three Goals for 2050",
+      "topic": "World",
+      "summary": "The world aviation body wants people to travel safely by air.",
+      "date_published": "2026-12-08T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/icao-air-travel-goals-2050-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/icao-air-travel-goals-2050-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/icao-air-travel-goals-2050-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Lyon Pairs Light Art With Candles in the Windows",
+      "topic": "Culture",
+      "summary": "People can see light art for free in the French city.",
+      "date_published": "2026-12-08T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/lyon-festival-of-lights-windows-candles-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/lyon-festival-of-lights-windows-candles-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/lyon-festival-of-lights-windows-candles-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Two Years Behind a Picture of the Andromeda Galaxy",
+      "topic": "Science",
+      "summary": "A photographer spent two years making a picture of Andromeda.",
+      "date_published": "2026-12-08T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/nasa-andromeda-galaxy-exposure-250-hours-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/nasa-andromeda-galaxy-exposure-250-hours-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/nasa-andromeda-galaxy-exposure-250-hours-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "Alex Dunne Becomes Ireland’s First Formula 2 Champion",
       "topic": "Sport",
@@ -119,126 +239,6 @@
         "1": "https://newsbylevels.com/news/thailand-parliament-no-confidence-debate-anutin-december-2026/level-1/",
         "2": "https://newsbylevels.com/news/thailand-parliament-no-confidence-debate-anutin-december-2026/level-2/",
         "3": "https://newsbylevels.com/news/thailand-parliament-no-confidence-debate-anutin-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Emre Sakçı Wins World Short-Course Swimming Gold",
-      "topic": "Sport",
-      "summary": "The Turkish swimmer came first in a race in Beijing.",
-      "date_published": "2026-12-06T19:04:39+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/emre-sakci-world-short-course-breaststroke-gold-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/emre-sakci-world-short-course-breaststroke-gold-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/emre-sakci-world-short-course-breaststroke-gold-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "China Says Tianwen-2 Collected Its First Asteroid Sample",
-      "topic": "Science",
-      "summary": "China says Tianwen-2 took a sample from a space rock.",
-      "date_published": "2026-12-06T19:04:38+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/tianwen-2-asteroid-first-sample-kamo-oalewa-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/tianwen-2-asteroid-first-sample-kamo-oalewa-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/tianwen-2-asteroid-first-sample-kamo-oalewa-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Bad Bunny Tops Spotify Global Artist List for a Fifth Time",
-      "topic": "Culture",
-      "summary": "Spotify named Bad Bunny its most-streamed artist in the world.",
-      "date_published": "2026-12-06T19:04:36+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/bad-bunny-fifth-spotify-global-top-artist-wrapped-2026/level-1/",
-        "2": "https://newsbylevels.com/news/bad-bunny-fifth-spotify-global-top-artist-wrapped-2026/level-2/",
-        "3": "https://newsbylevels.com/news/bad-bunny-fifth-spotify-global-top-artist-wrapped-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Young Chimpanzees Watch Others Groom, Study Finds",
-      "topic": "Science",
-      "summary": "A study looked at how young chimpanzees watch animals in their group.",
-      "date_published": "2026-12-06T19:04:35+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/young-chimpanzees-watch-grooming-social-learning-uganda-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/young-chimpanzees-watch-grooming-social-learning-uganda-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/young-chimpanzees-watch-grooming-social-learning-uganda-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Gambians Vote With Marbles in Presidential Election",
-      "topic": "World",
-      "summary": "People used small glass balls to vote for a president.",
-      "date_published": "2026-12-06T19:04:34+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/gambia-presidential-election-marble-voting-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/gambia-presidential-election-marble-voting-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/gambia-presidential-election-marble-voting-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Agnes Ngetich Wins Her First Marathon in Valencia",
-      "topic": "Sport",
-      "summary": "Agnes Ngetich won her first marathon in Spain.",
-      "date_published": "2026-12-06T14:58:41+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/ngetich-deriba-win-valencia-marathon-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/ngetich-deriba-win-valencia-marathon-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/ngetich-deriba-win-valencia-marathon-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Teams Search for Tiger After Escape Near Chennai",
-      "topic": "World",
-      "summary": "A tiger left its enclosure near Chennai. Teams are looking for it.",
-      "date_published": "2026-12-06T14:58:40+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/tiger-escape-vandalur-zoo-search-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/tiger-escape-vandalur-zoo-search-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/tiger-escape-vandalur-zoo-search-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Copenhagen Opens Public Water Centre With Ten Pools",
-      "topic": "World",
-      "summary": "The Danish capital has opened a centre with ten pools.",
-      "date_published": "2026-12-06T14:58:38+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/copenhagen-kai-water-culture-house-opens-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/copenhagen-kai-water-culture-house-opens-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/copenhagen-kai-water-culture-house-opens-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "King Charles and Technology Leaders Present AI Principles",
-      "topic": "Technology",
-      "summary": "The group presented principles for developing artificial intelligence.",
-      "date_published": "2026-12-06T14:58:37+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/king-charles-technology-leaders-ai-principles-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/king-charles-technology-leaders-ai-principles-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/king-charles-technology-leaders-ai-principles-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Researchers Record Rare Deep-Sea Anglerfish Feeding",
-      "topic": "Science",
-      "summary": "Researchers watched an anglerfish eat on a research ship.",
-      "date_published": "2026-12-06T14:58:36+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/deep-sea-anglerfish-feeding-video-namibia-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/deep-sea-anglerfish-feeding-video-namibia-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/deep-sea-anglerfish-feeding-video-namibia-december-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
