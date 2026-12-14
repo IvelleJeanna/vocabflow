@@ -1,7 +1,127 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-13T14:26:22Z",
+  "generated_at": "2026-12-14T15:38:24Z",
   "items": [
+    {
+      "title": "England learns its 2027 Women's World Cup fixtures",
+      "topic": "Sports",
+      "summary": "England will play Morocco first at the 2027 World Cup.",
+      "date_published": "2026-12-14T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/england-womens-world-cup-group-b-fixtures-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/england-womens-world-cup-group-b-fixtures-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/england-womens-world-cup-group-b-fixtures-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Google adds a second kind of check to SynthID Detector",
+      "topic": "Technology",
+      "summary": "The tool can look for two kinds of information.",
+      "date_published": "2026-12-14T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/google-synthid-checks-content-credentials-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/google-synthid-checks-content-credentials-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/google-synthid-checks-content-credentials-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Guangxi updates its catalogue of wild plants",
+      "topic": "Environment",
+      "summary": "The list includes more than ten thousand wild plant entries.",
+      "date_published": "2026-12-14T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/guangxi-wild-plant-catalogue-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/guangxi-wild-plant-catalogue-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/guangxi-wild-plant-catalogue-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Macao exhibition pairs botanical art from two museum collections",
+      "topic": "Culture",
+      "summary": "The exhibition is called Timeless Bloom.",
+      "date_published": "2026-12-14T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/macao-timeless-bloom-botanical-treasures-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/macao-timeless-bloom-botanical-treasures-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/macao-timeless-bloom-botanical-treasures-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Malaysia opens the first section of its East Coast Rail Link",
+      "topic": "Transport",
+      "summary": "The first section connects Gombak and Kota Bharu.",
+      "date_published": "2026-12-14T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/malaysia-east-coast-rail-link-first-section-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/malaysia-east-coast-rail-link-first-section-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/malaysia-east-coast-rail-link-first-section-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Brazil’s Congress approves limits on spending growth",
+      "topic": "Business",
+      "summary": "Both houses of Congress backed the change.",
+      "date_published": "2026-12-13T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/brazil-congress-spending-amendment-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/brazil-congress-spending-amendment-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/brazil-congress-spending-amendment-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Singapore airport operator investigates theft of passenger data",
+      "topic": "Technology",
+      "summary": "The operator says flights could continue.",
+      "date_published": "2026-12-13T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/changi-airport-passenger-data-investigation-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/changi-airport-passenger-data-investigation-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/changi-airport-passenger-data-investigation-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Rio’s mayor says he will sign a tourist fee bill",
+      "topic": "World",
+      "summary": "The mayor says he plans to sign the bill.",
+      "date_published": "2026-12-13T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/rio-mayor-tourism-fee-bill-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/rio-mayor-tourism-fee-bill-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/rio-mayor-tourism-fee-bill-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Singapore exhibition sets Southeast Asian art beside US Pop Art",
+      "topic": "Culture",
+      "summary": "Works from Southeast Asia appear next to works from the United States.",
+      "date_published": "2026-12-13T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/singapore-pop-after-pop-gallery-opens-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/singapore-pop-after-pop-gallery-opens-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/singapore-pop-after-pop-gallery-opens-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "UN water meeting closes with new funding pledges",
+      "topic": "Environment",
+      "summary": "The UN meeting ended in Abu Dhabi on December 10.",
+      "date_published": "2026-12-13T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/un-water-conference-pledges-close-abu-dhabi-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/un-water-conference-pledges-close-abu-dhabi-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/un-water-conference-pledges-close-abu-dhabi-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "Canberra United makes it four wins in a row",
       "topic": "Sports",
@@ -119,126 +239,6 @@
         "1": "https://newsbylevels.com/news/tess-tno2-archival-dwarf-planet-candidate-december-2026/level-1/",
         "2": "https://newsbylevels.com/news/tess-tno2-archival-dwarf-planet-candidate-december-2026/level-2/",
         "3": "https://newsbylevels.com/news/tess-tno2-archival-dwarf-planet-candidate-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Gadi Eisenkot takes office as Israel's prime minister",
-      "topic": "World",
-      "summary": "Gadi Eisenkot took the oath after a vote in parliament.",
-      "date_published": "2026-12-12T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/eisenkot-israel-confidence-vote-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/eisenkot-israel-confidence-vote-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/eisenkot-israel-confidence-vote-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Guggenheim Abu Dhabi welcomes its first public visitors",
-      "topic": "Culture",
-      "summary": "Visitors can take tours in Arabic or English.",
-      "date_published": "2026-12-12T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/guggenheim-abu-dhabi-public-opening-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/guggenheim-abu-dhabi-public-opening-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/guggenheim-abu-dhabi-public-opening-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Nepal's bowlers seal a qualifier play-off win over the UAE",
-      "topic": "Sports",
-      "summary": "Nepal scored 141 runs and the UAE scored 77.",
-      "date_published": "2026-12-12T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/nepal-uae-cricket-qualifier-playoff-kirtipur-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/nepal-uae-cricket-qualifier-playoff-kirtipur-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/nepal-uae-cricket-qualifier-playoff-kirtipur-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Lab study identifies two sensors for bitterness in roasted cocoa",
-      "topic": "Science",
-      "summary": "A study found two taste sensors that react to substances in roasted cocoa.",
-      "date_published": "2026-12-12T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/roasted-cocoa-bitter-taste-receptors-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/roasted-cocoa-bitter-taste-receptors-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/roasted-cocoa-bitter-taste-receptors-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A Spinosaurus jaw carries signs of healed bites",
-      "topic": "Science",
-      "summary": "Eleven wounds on the bone healed before the animal died.",
-      "date_published": "2026-12-12T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/spinosaurus-morocco-jaw-healed-marks-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/spinosaurus-morocco-jaw-healed-marks-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/spinosaurus-morocco-jaw-healed-marks-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "EU moves its long-term budget talks to January",
-      "topic": "Business",
-      "summary": "The next talks are expected in January.",
-      "date_published": "2026-12-11T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/eu-long-term-budget-talks-delayed-january-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/eu-long-term-budget-talks-delayed-january-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/eu-long-term-budget-talks-delayed-january-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "NASA's Mars Odyssey mission ends after 25 years in orbit",
-      "topic": "Space",
-      "summary": "The spacecraft spent more than 25 years circling Mars.",
-      "date_published": "2026-12-11T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/nasa-mars-odyssey-ends-mission-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/nasa-mars-odyssey-ends-mission-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/nasa-mars-odyssey-ends-mission-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Bone tools link Neanderthals' red ochre to hide work",
-      "topic": "Science",
-      "summary": "Red marks remained on tools made from horse bones.",
-      "date_published": "2026-12-11T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/neanderthal-ochre-hide-bone-tools-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/neanderthal-ochre-hide-bone-tools-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/neanderthal-ochre-hide-bone-tools-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A squirrel's leap wins a comedy wildlife photography prize",
-      "topic": "Culture",
-      "summary": "Kevin Lohman photographed a squirrel and an owl.",
-      "date_published": "2026-12-11T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/nikon-comedy-wildlife-owl-squirrel-winner-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/nikon-comedy-wildlife-owl-squirrel-winner-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/nikon-comedy-wildlife-owl-squirrel-winner-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "UK lawmakers approve the first phase of Parliament repairs",
-      "topic": "World",
-      "summary": "The first part of the work can go ahead.",
-      "date_published": "2026-12-11T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/westminster-parliament-first-repairs-phase-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/westminster-parliament-first-repairs-phase-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/westminster-parliament-first-repairs-phase-december-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
