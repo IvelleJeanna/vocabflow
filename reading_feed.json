@@ -1,7 +1,187 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-14T15:38:24Z",
+  "generated_at": "2026-12-15T20:19:14Z",
   "items": [
+    {
+      "title": "African Union leaders arrive for the G20 in Miami",
+      "topic": "World",
+      "summary": "The G20 meeting brought leaders to Florida.",
+      "date_published": "2026-12-15T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/african-union-miami-g20-arrival-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/african-union-miami-g20-arrival-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/african-union-miami-g20-arrival-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Dubai Capitals take the last ILT20 playoff place",
+      "topic": "Sports",
+      "summary": "Phil Salt helped Dubai win a cricket match.",
+      "date_published": "2026-12-15T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/dubai-capitals-ilt20-playoff-phil-salt-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/dubai-capitals-ilt20-playoff-phil-salt-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/dubai-capitals-ilt20-playoff-phil-salt-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Scientists report a fresh lava overflow at Kilauea",
+      "topic": "Science",
+      "summary": "The flow lasted about fifteen minutes.",
+      "date_published": "2026-12-15T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/kilauea-lava-overflow-observations-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/kilauea-lava-overflow-observations-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/kilauea-lava-overflow-observations-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Perseverance returns to using its main radio on Mars",
+      "topic": "Technology",
+      "summary": "NASA says normal radio use is back.",
+      "date_published": "2026-12-15T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/perseverance-main-radio-restored-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/perseverance-main-radio-restored-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/perseverance-main-radio-restored-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Rivian demonstrates a new driving assistance feature",
+      "topic": "Business",
+      "summary": "A driver must keep watching the road.",
+      "date_published": "2026-12-15T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/rivian-point-to-point-early-access-demo-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/rivian-point-to-point-early-access-demo-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/rivian-point-to-point-early-access-demo-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Escaped tiger is captured alive after eight days in Chennai",
+      "topic": "Environment",
+      "summary": "Rescue teams caught the tiger in Chennai.",
+      "date_published": "2026-12-15T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/chennai-vandalur-tiger-recaptured-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/chennai-vandalur-tiger-recaptured-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/chennai-vandalur-tiger-recaptured-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Study links climate patterns to changes in coastal flood risk",
+      "topic": "Science",
+      "summary": "Researchers studied how storms push up water levels.",
+      "date_published": "2026-12-15T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/global-storm-surge-climate-variability-study-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/global-storm-surge-climate-variability-study-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/global-storm-surge-climate-variability-study-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Harry Kane wins the BBC Sports Personality of the Year award",
+      "topic": "Sports",
+      "summary": "The football player came first in a public vote.",
+      "date_published": "2026-12-15T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/harry-kane-bbc-sports-personality-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/harry-kane-bbc-sports-personality-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/harry-kane-bbc-sports-personality-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Trams return to Lausanne on a new line to Renens",
+      "topic": "Transport",
+      "summary": "A new tram joins Lausanne and Renens.",
+      "date_published": "2026-12-15T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/lausanne-renens-tram-line-five-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/lausanne-renens-tram-line-five-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/lausanne-renens-tram-line-five-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Springsteen and Jagger make surprise appearances at a New York show",
+      "topic": "Culture",
+      "summary": "Four well-known singers joined the show.",
+      "date_published": "2026-12-15T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/new-york-irving-plaza-surprise-guests-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/new-york-irving-plaza-surprise-guests-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/new-york-irving-plaza-surprise-guests-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "NASA explains the asteroid behind December's Geminids",
+      "topic": "Science",
+      "summary": "The meteors come from material linked to an asteroid.",
+      "date_published": "2026-12-14T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/geminids-phaethon-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/geminids-phaethon-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/geminids-phaethon-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Flexible fin uses power more efficiently in a water test",
+      "topic": "Technology",
+      "summary": "Researchers tested three tails in water.",
+      "date_published": "2026-12-14T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/michigan-flexible-fin-robot-boats-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/michigan-flexible-fin-robot-boats-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/michigan-flexible-fin-robot-boats-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "International art festival ends after six days in Doha",
+      "topic": "Culture",
+      "summary": "The event lasted six days.",
+      "date_published": "2026-12-14T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/qatar-international-art-festival-closes-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/qatar-international-art-festival-closes-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/qatar-international-art-festival-closes-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Sale Sharks end Leinster's long Champions Cup pool winning run",
+      "topic": "Sports",
+      "summary": "Sale won the rugby match by three points.",
+      "date_published": "2026-12-14T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/sale-sharks-end-leinster-pool-winning-run-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/sale-sharks-end-leinster-pool-winning-run-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/sale-sharks-end-leinster-pool-winning-run-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Southern California water agency votes to take on most expected state cuts",
+      "topic": "Environment",
+      "summary": "The decision covers the next two years.",
+      "date_published": "2026-12-14T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/southern-california-colorado-river-cuts-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/southern-california-colorado-river-cuts-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/southern-california-colorado-river-cuts-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "England learns its 2027 Women's World Cup fixtures",
       "topic": "Sports",
@@ -59,186 +239,6 @@
         "1": "https://newsbylevels.com/news/malaysia-east-coast-rail-link-first-section-december-2026/level-1/",
         "2": "https://newsbylevels.com/news/malaysia-east-coast-rail-link-first-section-december-2026/level-2/",
         "3": "https://newsbylevels.com/news/malaysia-east-coast-rail-link-first-section-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Brazil’s Congress approves limits on spending growth",
-      "topic": "Business",
-      "summary": "Both houses of Congress backed the change.",
-      "date_published": "2026-12-13T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/brazil-congress-spending-amendment-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/brazil-congress-spending-amendment-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/brazil-congress-spending-amendment-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Singapore airport operator investigates theft of passenger data",
-      "topic": "Technology",
-      "summary": "The operator says flights could continue.",
-      "date_published": "2026-12-13T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/changi-airport-passenger-data-investigation-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/changi-airport-passenger-data-investigation-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/changi-airport-passenger-data-investigation-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Rio’s mayor says he will sign a tourist fee bill",
-      "topic": "World",
-      "summary": "The mayor says he plans to sign the bill.",
-      "date_published": "2026-12-13T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/rio-mayor-tourism-fee-bill-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/rio-mayor-tourism-fee-bill-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/rio-mayor-tourism-fee-bill-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Singapore exhibition sets Southeast Asian art beside US Pop Art",
-      "topic": "Culture",
-      "summary": "Works from Southeast Asia appear next to works from the United States.",
-      "date_published": "2026-12-13T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/singapore-pop-after-pop-gallery-opens-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/singapore-pop-after-pop-gallery-opens-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/singapore-pop-after-pop-gallery-opens-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "UN water meeting closes with new funding pledges",
-      "topic": "Environment",
-      "summary": "The UN meeting ended in Abu Dhabi on December 10.",
-      "date_published": "2026-12-13T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/un-water-conference-pledges-close-abu-dhabi-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/un-water-conference-pledges-close-abu-dhabi-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/un-water-conference-pledges-close-abu-dhabi-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Canberra United makes it four wins in a row",
-      "topic": "Sports",
-      "summary": "A goal after half-time gave Canberra United a 1–0 win.",
-      "date_published": "2026-12-13T13:00:03+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/canberra-united-fourth-win-wellington-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/canberra-united-fourth-win-wellington-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/canberra-united-fourth-win-wellington-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Four countries join a project to protect the Iberian desman",
-      "topic": "Environment",
-      "summary": "The desman is a mammal that spends time in water.",
-      "date_published": "2026-12-13T13:00:03+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/iberian-desman-life-project-rivers-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/iberian-desman-life-project-rivers-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/iberian-desman-life-project-rivers-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Penn Museum opens galleries on life and death in ancient Egypt",
-      "topic": "Culture",
-      "summary": "Visitors can learn about daily life and beliefs about death.",
-      "date_published": "2026-12-13T13:00:03+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/penn-museum-egypt-life-afterlife-galleries-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/penn-museum-egypt-life-afterlife-galleries-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/penn-museum-egypt-life-afterlife-galleries-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "UN Tourism names 49 villages in its 2026 list",
-      "topic": "World",
-      "summary": "Eski Datça in Türkiye is one of 49 villages on the list.",
-      "date_published": "2026-12-13T13:00:03+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/un-tourism-best-villages-2026-buenos-aires/level-1/",
-        "2": "https://newsbylevels.com/news/un-tourism-best-villages-2026-buenos-aires/level-2/",
-        "3": "https://newsbylevels.com/news/un-tourism-best-villages-2026-buenos-aires/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Webb sees possible flares on young objects in Orion",
-      "topic": "Science",
-      "summary": "Some flashes may come from objects as light as giant planets.",
-      "date_published": "2026-12-13T13:00:03+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/webb-orion-short-flares-candidates-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/webb-orion-short-flares-candidates-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/webb-orion-short-flares-candidates-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Federal Reserve raises its target rate by a quarter point",
-      "topic": "Business",
-      "summary": "The new target range runs from 4% to 4.25%.",
-      "date_published": "2026-12-12T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/federal-reserve-december-rate-rise-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/federal-reserve-december-rate-rise-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/federal-reserve-december-rate-rise-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A Venice architecture exhibition comes home to Macao",
-      "topic": "Culture",
-      "summary": "Parallel Worlds opened to the public on December 11.",
-      "date_published": "2026-12-12T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/macao-parallel-worlds-architecture-exhibition-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/macao-parallel-worlds-architecture-exhibition-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/macao-parallel-worlds-architecture-exhibition-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Look-alike tree frogs turn out to belong to different groups",
-      "topic": "Science",
-      "summary": "Scientists gave one group a name from a local language.",
-      "date_published": "2026-12-12T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/new-guinea-tree-frogs-auparoparo-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/new-guinea-tree-frogs-auparoparo-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/new-guinea-tree-frogs-auparoparo-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Sindarov secures world chess title with a draw",
-      "topic": "Sports",
-      "summary": "A draw in the 13th game gave Javokhir Sindarov enough points.",
-      "date_published": "2026-12-12T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/sindarov-world-chess-title-draw-cologny-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/sindarov-world-chess-title-draw-cologny-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/sindarov-world-chess-title-draw-cologny-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Archived telescope images point to a possible dwarf planet",
-      "topic": "Technology",
-      "summary": "Two searches spotted the same object beyond Neptune.",
-      "date_published": "2026-12-12T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/tess-tno2-archival-dwarf-planet-candidate-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/tess-tno2-archival-dwarf-planet-candidate-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/tess-tno2-archival-dwarf-planet-candidate-december-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
