@@ -1,7 +1,67 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-15T20:19:14Z",
+  "generated_at": "2026-12-16T12:22:33Z",
   "items": [
+    {
+      "title": "Two films set an advance ticket record at AMC and Odeon",
+      "topic": "Culture",
+      "summary": "AMC says two new films have set a record together.",
+      "date_published": "2026-12-16T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/amc-odeon-dune-avengers-presale-record-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/amc-odeon-dune-avengers-presale-record-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/amc-odeon-dune-avengers-presale-record-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A tiny shrew gets a scientific name in Colorado",
+      "topic": "Science",
+      "summary": "The animal lives in the mountains of Colorado.",
+      "date_published": "2026-12-16T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/colorado-san-juan-tiny-shrew-new-species-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/colorado-san-juan-tiny-shrew-new-species-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/colorado-san-juan-tiny-shrew-new-species-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "ECB chooses birds and rivers for future euro notes",
+      "topic": "Business",
+      "summary": "The European Central Bank has picked a design for future euro notes.",
+      "date_published": "2026-12-16T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/ecb-selects-birds-rivers-euro-banknotes-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/ecb-selects-birds-rivers-euro-banknotes-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/ecb-selects-birds-rivers-euro-banknotes-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Eurostar starts direct trains from London to Antwerp",
+      "topic": "World",
+      "summary": "Eurostar has added a direct train trip to Belgium.",
+      "date_published": "2026-12-16T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/eurostar-london-antwerp-direct-trains-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/eurostar-london-antwerp-direct-trains-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/eurostar-london-antwerp-direct-trains-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Hull climb to sixth after beating Tottenham",
+      "topic": "Sports",
+      "summary": "Hull won the match by two goals to zero.",
+      "date_published": "2026-12-16T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/hull-city-tottenham-two-goals-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/hull-city-tottenham-two-goals-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/hull-city-tottenham-two-goals-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "African Union leaders arrive for the G20 in Miami",
       "topic": "World",
@@ -179,66 +239,6 @@
         "1": "https://newsbylevels.com/news/southern-california-colorado-river-cuts-december-2026/level-1/",
         "2": "https://newsbylevels.com/news/southern-california-colorado-river-cuts-december-2026/level-2/",
         "3": "https://newsbylevels.com/news/southern-california-colorado-river-cuts-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "England learns its 2027 Women's World Cup fixtures",
-      "topic": "Sports",
-      "summary": "England will play Morocco first at the 2027 World Cup.",
-      "date_published": "2026-12-14T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/england-womens-world-cup-group-b-fixtures-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/england-womens-world-cup-group-b-fixtures-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/england-womens-world-cup-group-b-fixtures-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Google adds a second kind of check to SynthID Detector",
-      "topic": "Technology",
-      "summary": "The tool can look for two kinds of information.",
-      "date_published": "2026-12-14T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/google-synthid-checks-content-credentials-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/google-synthid-checks-content-credentials-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/google-synthid-checks-content-credentials-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Guangxi updates its catalogue of wild plants",
-      "topic": "Environment",
-      "summary": "The list includes more than ten thousand wild plant entries.",
-      "date_published": "2026-12-14T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/guangxi-wild-plant-catalogue-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/guangxi-wild-plant-catalogue-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/guangxi-wild-plant-catalogue-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Macao exhibition pairs botanical art from two museum collections",
-      "topic": "Culture",
-      "summary": "The exhibition is called Timeless Bloom.",
-      "date_published": "2026-12-14T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/macao-timeless-bloom-botanical-treasures-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/macao-timeless-bloom-botanical-treasures-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/macao-timeless-bloom-botanical-treasures-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Malaysia opens the first section of its East Coast Rail Link",
-      "topic": "Transport",
-      "summary": "The first section connects Gombak and Kota Bharu.",
-      "date_published": "2026-12-14T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/malaysia-east-coast-rail-link-first-section-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/malaysia-east-coast-rail-link-first-section-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/malaysia-east-coast-rail-link-first-section-december-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
