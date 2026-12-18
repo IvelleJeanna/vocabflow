@@ -1,7 +1,127 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-17T07:17:35Z",
+  "generated_at": "2026-12-18T06:33:40Z",
   "items": [
+    {
+      "title": "Australian leaders to discuss AI after online attacks",
+      "topic": "World",
+      "summary": "The leaders will discuss online attacks.",
+      "date_published": "2026-12-17T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/australia-leaders-meeting-ai-attacks-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/australia-leaders-meeting-ai-attacks-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/australia-leaders-meeting-ai-attacks-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "British stone factory plans to pair robots with skilled workers",
+      "topic": "Technology",
+      "summary": "A factory plans to use machines to make decorations.",
+      "date_published": "2026-12-17T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/british-robot-stone-factory-training-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/british-robot-stone-factory-training-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/british-robot-stone-factory-training-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Canada declares the Eskimo curlew extinct",
+      "topic": "Environment",
+      "summary": "People last saw the bird for certain in 1963.",
+      "date_published": "2026-12-17T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/canada-eskimo-curlew-extinction-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/canada-eskimo-curlew-extinction-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/canada-eskimo-curlew-extinction-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Protected land accounts for a growing share of Europe’s burned area",
+      "topic": "Environment",
+      "summary": "A new study looks at where fires burned.",
+      "date_published": "2026-12-17T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/europe-fires-share-protected-land-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/europe-fires-share-protected-land-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/europe-fires-share-protected-land-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Manchester City beat Bradford 5–0 to reach cup semi-finals",
+      "topic": "Sports",
+      "summary": "The win takes City into the next round.",
+      "date_published": "2026-12-17T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/manchester-city-bradford-cup-semi-final-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/manchester-city-bradford-cup-semi-final-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/manchester-city-bradford-cup-semi-final-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Adobe gives photographers a choice over generative AI",
+      "topic": "Technology",
+      "summary": "Adobe is adding a new control to two photo apps.",
+      "date_published": "2026-12-17T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/adobe-photo-tools-generative-ai-setting-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/adobe-photo-tools-generative-ai-setting-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/adobe-photo-tools-generative-ai-setting-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Two keyboard players prepare for a cumbia final in Argentina",
+      "topic": "Culture",
+      "summary": "Two musicians will play on Saturday.",
+      "date_published": "2026-12-17T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/buenos-aires-cumbia-keyboard-final-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/buenos-aires-cumbia-keyboard-final-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/buenos-aires-cumbia-keyboard-final-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Five museums secure 81 Dorset fossils for Britain",
+      "topic": "Science",
+      "summary": "The collection will stay in Britain.",
+      "date_published": "2026-12-17T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/dorset-five-museums-save-fossils-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/dorset-five-museums-save-fossils-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/dorset-five-museums-save-fossils-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Messi wins third straight top player award in MLS",
+      "topic": "Sports",
+      "summary": "The football star won the same prize three times.",
+      "date_published": "2026-12-17T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/messi-third-straight-mls-award-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/messi-third-straight-mls-award-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/messi-third-straight-mls-award-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "UK inflation holds at 3.6% as petrol gets cheaper",
+      "topic": "Business",
+      "summary": "The price at the pump fell in November.",
+      "date_published": "2026-12-17T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/uk-november-inflation-petrol-prices-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/uk-november-inflation-petrol-prices-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/uk-november-inflation-petrol-prices-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "Alega Bay gathers for the palolo harvest",
       "topic": "Environment",
@@ -119,126 +239,6 @@
         "1": "https://newsbylevels.com/news/hull-city-tottenham-two-goals-december-2026/level-1/",
         "2": "https://newsbylevels.com/news/hull-city-tottenham-two-goals-december-2026/level-2/",
         "3": "https://newsbylevels.com/news/hull-city-tottenham-two-goals-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "African Union leaders arrive for the G20 in Miami",
-      "topic": "World",
-      "summary": "The G20 meeting brought leaders to Florida.",
-      "date_published": "2026-12-15T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/african-union-miami-g20-arrival-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/african-union-miami-g20-arrival-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/african-union-miami-g20-arrival-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Dubai Capitals take the last ILT20 playoff place",
-      "topic": "Sports",
-      "summary": "Phil Salt helped Dubai win a cricket match.",
-      "date_published": "2026-12-15T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/dubai-capitals-ilt20-playoff-phil-salt-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/dubai-capitals-ilt20-playoff-phil-salt-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/dubai-capitals-ilt20-playoff-phil-salt-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Scientists report a fresh lava overflow at Kilauea",
-      "topic": "Science",
-      "summary": "The flow lasted about fifteen minutes.",
-      "date_published": "2026-12-15T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/kilauea-lava-overflow-observations-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/kilauea-lava-overflow-observations-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/kilauea-lava-overflow-observations-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Perseverance returns to using its main radio on Mars",
-      "topic": "Technology",
-      "summary": "NASA says normal radio use is back.",
-      "date_published": "2026-12-15T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/perseverance-main-radio-restored-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/perseverance-main-radio-restored-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/perseverance-main-radio-restored-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Rivian demonstrates a new driving assistance feature",
-      "topic": "Business",
-      "summary": "A driver must keep watching the road.",
-      "date_published": "2026-12-15T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/rivian-point-to-point-early-access-demo-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/rivian-point-to-point-early-access-demo-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/rivian-point-to-point-early-access-demo-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Escaped tiger is captured alive after eight days in Chennai",
-      "topic": "Environment",
-      "summary": "Rescue teams caught the tiger in Chennai.",
-      "date_published": "2026-12-15T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/chennai-vandalur-tiger-recaptured-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/chennai-vandalur-tiger-recaptured-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/chennai-vandalur-tiger-recaptured-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Study links climate patterns to changes in coastal flood risk",
-      "topic": "Science",
-      "summary": "Researchers studied how storms push up water levels.",
-      "date_published": "2026-12-15T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/global-storm-surge-climate-variability-study-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/global-storm-surge-climate-variability-study-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/global-storm-surge-climate-variability-study-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Harry Kane wins the BBC Sports Personality of the Year award",
-      "topic": "Sports",
-      "summary": "The football player came first in a public vote.",
-      "date_published": "2026-12-15T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/harry-kane-bbc-sports-personality-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/harry-kane-bbc-sports-personality-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/harry-kane-bbc-sports-personality-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Trams return to Lausanne on a new line to Renens",
-      "topic": "Transport",
-      "summary": "A new tram joins Lausanne and Renens.",
-      "date_published": "2026-12-15T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/lausanne-renens-tram-line-five-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/lausanne-renens-tram-line-five-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/lausanne-renens-tram-line-five-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Springsteen and Jagger make surprise appearances at a New York show",
-      "topic": "Culture",
-      "summary": "Four well-known singers joined the show.",
-      "date_published": "2026-12-15T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/new-york-irving-plaza-surprise-guests-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/new-york-irving-plaza-surprise-guests-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/new-york-irving-plaza-surprise-guests-december-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
