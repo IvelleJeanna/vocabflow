@@ -1,7 +1,127 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-21T07:15:07Z",
+  "generated_at": "2026-12-22T07:31:54Z",
   "items": [
+    {
+      "title": "How fire helps and threatens giant trees in California",
+      "topic": "Nature",
+      "summary": "A small group of very large trees grows far from others of its kind.",
+      "date_published": "2026-12-21T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/california-giant-sequoia-fire-seeds-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/california-giant-sequoia-fire-seeds-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/california-giant-sequoia-fire-seeds-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A large study asks when having a partner matters for happiness",
+      "topic": "Science",
+      "summary": "Researchers wanted to learn how adults felt about their lives.",
+      "date_published": "2026-12-21T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/life-satisfaction-partner-study-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/life-satisfaction-partner-study-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/life-satisfaction-partner-study-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Pilot dispute leads to holiday flight cancellations in Australia",
+      "topic": "Transport",
+      "summary": "Some Australian passengers face a problem over Christmas.",
+      "date_published": "2026-12-21T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/qantaslink-pilots-holiday-flights-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/qantaslink-pilots-holiday-flights-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/qantaslink-pilots-holiday-flights-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Sydney chosen for the 2027 Earthshot Prize",
+      "topic": "Environment",
+      "summary": "An Australian city will host an event next year.",
+      "date_published": "2026-12-21T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/sydney-earthshot-prize-host-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/sydney-earthshot-prize-host-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/sydney-earthshot-prize-host-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "US Senate backs new rules for college sport",
+      "topic": "Education",
+      "summary": "Members of the US Senate voted on a plan for students who play sports.",
+      "date_published": "2026-12-21T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/us-senate-college-sport-vote-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/us-senate-college-sport-vote-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/us-senate-college-sport-vote-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Coaches offer a way across Britain during rail works",
+      "topic": "Travel",
+      "summary": "Some train journeys will be difficult over Christmas.",
+      "date_published": "2026-12-21T13:00:04+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/britain-christmas-coach-services-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/britain-christmas-coach-services-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/britain-christmas-coach-services-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A club in Busan puts dancing rules in the spotlight",
+      "topic": "Asia",
+      "summary": "A club opened its doors again with a change for visitors.",
+      "date_published": "2026-12-21T13:00:04+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/busan-music-club-dance-rules-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/busan-music-club-dance-rules-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/busan-music-club-dance-rules-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Molly Picklum takes a second straight world surfing title",
+      "topic": "Sport",
+      "summary": "Two surfers met in a final at Pipeline.",
+      "date_published": "2026-12-21T13:00:04+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/picklum-moore-pipeline-surfing-final-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/picklum-moore-pipeline-surfing-final-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/picklum-moore-pipeline-surfing-final-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Old photographs show British streets before cars took over",
+      "topic": "Culture",
+      "summary": "Old pictures reveal a different kind of town centre.",
+      "date_published": "2026-12-21T13:00:04+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/rosing-photos-somerset-exhibition-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/rosing-photos-somerset-exhibition-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/rosing-photos-somerset-exhibition-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Pine rings reveal two millennia of Tasmanian summers",
+      "topic": "Climate",
+      "summary": "Researchers look inside old trees in Tasmania.",
+      "date_published": "2026-12-21T13:00:04+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/tasmania-pine-rings-summer-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/tasmania-pine-rings-summer-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/tasmania-pine-rings-summer-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "Funding talks fall short for an Australian space flight",
       "topic": "World",
@@ -119,126 +239,6 @@
         "1": "https://newsbylevels.com/news/travis-head-adelaide-five-centuries-december-2026/level-1/",
         "2": "https://newsbylevels.com/news/travis-head-adelaide-five-centuries-december-2026/level-2/",
         "3": "https://newsbylevels.com/news/travis-head-adelaide-five-centuries-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Studio starts work on another James Bond game",
-      "topic": "Technology",
-      "summary": "A team returns to a familiar character.",
-      "date_published": "2026-12-19T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/bond-game-second-project-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/bond-game-second-project-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/bond-game-second-project-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "British retail sales rise as food sales fall",
-      "topic": "Business",
-      "summary": "Sales moved in different directions.",
-      "date_published": "2026-12-19T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/britain-november-shops-food-games-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/britain-november-shops-food-games-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/britain-november-shops-food-games-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Cornwall inn linked to a famous novel faces a hearing",
-      "topic": "Culture",
-      "summary": "A building gave a story its name.",
-      "date_published": "2026-12-19T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/cornwall-jamaica-inn-hearing-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/cornwall-jamaica-inn-hearing-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/cornwall-jamaica-inn-hearing-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Three hockey spectators to receive a bravery award",
-      "topic": "World",
-      "summary": "Spectators stepped in at a school game.",
-      "date_published": "2026-12-19T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/hockey-spectators-bravery-medal-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/hockey-spectators-bravery-medal-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/hockey-spectators-bravery-medal-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Land gift opens way for a Scottish wildlife reserve",
-      "topic": "Environment",
-      "summary": "A charity receives a donation.",
-      "date_published": "2026-12-19T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/scotland-highlands-land-wildlife-gift-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/scotland-highlands-land-wildlife-gift-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/scotland-highlands-land-wildlife-gift-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "British car production hits a November low",
-      "topic": "Business",
-      "summary": "Workers needed parts to build cars.",
-      "date_published": "2026-12-19T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/britain-november-car-factory-output-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/britain-november-car-factory-output-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/britain-november-car-factory-output-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Hastings prepares for its hundredth chess tournament",
-      "topic": "Sports",
-      "summary": "A town prepares for a competition.",
-      "date_published": "2026-12-19T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/hastings-chess-event-century-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/hastings-chess-event-century-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/hastings-chess-event-century-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Los Angeles uses parks to collect storm water",
-      "topic": "Environment",
-      "summary": "One day brought unusually heavy rain.",
-      "date_published": "2026-12-19T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/los-angeles-december-rain-parks-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/los-angeles-december-rain-parks-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/los-angeles-december-rain-parks-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Researchers ask dog owners to help study facial expressions",
-      "topic": "Science",
-      "summary": "Researchers need help with a study.",
-      "date_published": "2026-12-19T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/retriever-study-face-age-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/retriever-study-face-age-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/retriever-study-face-age-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A damaged road in Spain prompts a letter to Italy",
-      "topic": "World",
-      "summary": "A local resident wants repairs.",
-      "date_published": "2026-12-19T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/spain-roman-road-letter-italy-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/spain-roman-road-letter-italy-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/spain-roman-road-letter-italy-december-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
