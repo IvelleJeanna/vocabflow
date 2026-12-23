@@ -1,7 +1,127 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-22T07:31:54Z",
+  "generated_at": "2026-12-23T07:14:05Z",
   "items": [
+    {
+      "title": "Cambridge plans a garden shaped by a drawing from Darwin",
+      "topic": "Science",
+      "summary": "Visitors will be able to follow the lines of a drawing on foot.",
+      "date_published": "2026-12-22T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/darwin-cambridge-garden-branching-paths-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/darwin-cambridge-garden-branching-paths-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/darwin-cambridge-garden-branching-paths-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A factory in Durham makes chips that bend",
+      "topic": "Technology",
+      "summary": "A very small part could fit inside a label.",
+      "date_published": "2026-12-22T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/durham-flexible-chips-packaging-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/durham-flexible-chips-packaging-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/durham-flexible-chips-packaging-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Kyiv dancers rehearse a ballet based on a Ukrainian song",
+      "topic": "Culture",
+      "summary": "Dancers in Kyiv are getting ready for a new show.",
+      "date_published": "2026-12-22T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/kyiv-shchedryk-ballet-rehearsals-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/kyiv-shchedryk-ballet-rehearsals-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/kyiv-shchedryk-ballet-rehearsals-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Weather charts help farmers in Malawi plan for dry months",
+      "topic": "Environment",
+      "summary": "One family is growing food near a stream.",
+      "date_published": "2026-12-22T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/malawi-farmers-weather-chart-potatoes-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/malawi-farmers-weather-chart-potatoes-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/malawi-farmers-weather-chart-potatoes-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Egypt remembers singer Mohamed Mounir and his Nubian sound",
+      "topic": "Culture",
+      "summary": "People of different ages knew the songs of Mohamed Mounir.",
+      "date_published": "2026-12-22T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/mohamed-mounir-egypt-nubian-songs-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/mohamed-mounir-egypt-nubian-songs-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/mohamed-mounir-egypt-nubian-songs-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Cambridge museum identifies a second Helen of Troy by Rossetti",
+      "topic": "Culture",
+      "summary": "A museum has changed its mind about a painting.",
+      "date_published": "2026-12-22T13:00:01+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/cambridge-rossetti-helen-painting-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/cambridge-rossetti-helen-painting-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/cambridge-rossetti-helen-painting-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Ellyse Perry sets a scoring record as Australia win in Sri Lanka",
+      "topic": "Culture",
+      "summary": "One player helped her team win and set a record.",
+      "date_published": "2026-12-22T13:00:01+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/ellyse-perry-australia-cricket-record-dambulla-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/ellyse-perry-australia-cricket-record-dambulla-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/ellyse-perry-australia-cricket-record-dambulla-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "England plans a decade of work to help wild salmon return",
+      "topic": "Environment",
+      "summary": "Young salmon need a clear route back from the sea.",
+      "date_published": "2026-12-22T13:00:01+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/england-salmon-return-river-don-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/england-salmon-return-river-don-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/england-salmon-return-river-don-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Japanese team makes recyclable plastic at room temperature",
+      "topic": "Science",
+      "summary": "A team in Japan has used a gas to make a new material.",
+      "date_published": "2026-12-22T13:00:01+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/japan-plastic-carbon-room-temperature-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/japan-plastic-carbon-room-temperature-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/japan-plastic-carbon-room-temperature-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Sicily approves help with rent and study for young residents",
+      "topic": "World",
+      "summary": "A new plan could help students pay their bills.",
+      "date_published": "2026-12-22T13:00:01+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/sicily-young-residents-rent-study-grants-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/sicily-young-residents-rent-study-grants-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/sicily-young-residents-rent-study-grants-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "How fire helps and threatens giant trees in California",
       "topic": "Nature",
@@ -119,126 +239,6 @@
         "1": "https://newsbylevels.com/news/tasmania-pine-rings-summer-december-2026/level-1/",
         "2": "https://newsbylevels.com/news/tasmania-pine-rings-summer-december-2026/level-2/",
         "3": "https://newsbylevels.com/news/tasmania-pine-rings-summer-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Funding talks fall short for an Australian space flight",
-      "topic": "World",
-      "summary": "A plan for an astronaut needs money.",
-      "date_published": "2026-12-20T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/australia-esa-astronaut-funding-talks-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/australia-esa-astronaut-funding-talks-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/australia-esa-astronaut-funding-talks-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Britain plans a price limit for some longer rail journeys",
-      "topic": "Business",
-      "summary": "Some passengers could pay less next year.",
-      "date_published": "2026-12-20T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/britain-long-distance-train-ticket-price-limit-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/britain-long-distance-train-ticket-price-limit-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/britain-long-distance-train-ticket-price-limit-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "December brings the closest full moon in eight years",
-      "topic": "Science",
-      "summary": "The last full moon of the year is coming.",
-      "date_published": "2026-12-20T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/december-full-moon-near-earth-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/december-full-moon-near-earth-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/december-full-moon-near-earth-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Jost Kobusch plans a solo winter climb on Everest",
-      "topic": "Sports",
-      "summary": "A climber wants to take on a mountain alone.",
-      "date_published": "2026-12-20T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/kobusch-everest-winter-west-ridge-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/kobusch-everest-winter-west-ridge-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/kobusch-everest-winter-west-ridge-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Manchester helps a Christmas attraction reach a wider audience",
-      "topic": "Culture",
-      "summary": "A Christmas experience has expanded to another city.",
-      "date_published": "2026-12-20T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/manchester-christmas-attraction-laplanduk-visitors-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/manchester-christmas-attraction-laplanduk-visitors-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/manchester-christmas-attraction-laplanduk-visitors-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Broken water pipe leaves a hole in a Brooklyn street",
-      "topic": "World",
-      "summary": "A water pipe broke in New York.",
-      "date_published": "2026-12-20T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/brooklyn-fourth-avenue-broken-pipe-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/brooklyn-fourth-avenue-broken-pipe-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/brooklyn-fourth-avenue-broken-pipe-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Fashion agencies call for labels on digital models",
-      "topic": "Technology",
-      "summary": "Online shoppers may see a model made by a computer.",
-      "date_published": "2026-12-20T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/fashion-agencies-digital-models-disclosure-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/fashion-agencies-digital-models-disclosure-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/fashion-agencies-digital-models-disclosure-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A London project aims to map visits by foxes",
-      "topic": "Environment",
-      "summary": "An unusual tail helps a London resident remember a visitor.",
-      "date_published": "2026-12-20T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/hackney-fox-sightings-map-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/hackney-fox-sightings-map-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/hackney-fox-sightings-map-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Leeds singers bring a Dickens story to the stage",
-      "topic": "Culture",
-      "summary": "A group of singers brings a book to life.",
-      "date_published": "2026-12-20T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/leeds-opera-north-dickens-carol-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/leeds-opera-north-dickens-carol-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/leeds-opera-north-dickens-carol-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Travis Head reaches a rare cricket milestone in Adelaide",
-      "topic": "Sports",
-      "summary": "Two Australian players ended with different scores.",
-      "date_published": "2026-12-20T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/travis-head-adelaide-five-centuries-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/travis-head-adelaide-five-centuries-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/travis-head-adelaide-five-centuries-december-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
