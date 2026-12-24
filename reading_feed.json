@@ -1,7 +1,127 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-23T07:14:05Z",
+  "generated_at": "2026-12-24T07:26:05Z",
   "items": [
+    {
+      "title": "Irish cyclist asks for help finding medals stolen in Cambridge",
+      "topic": "Sport",
+      "summary": "Alice Sharpe says someone took her bag from a car in England.",
+      "date_published": "2026-12-23T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/alice-sharpe-cycling-medals-cambridge-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/alice-sharpe-cycling-medals-cambridge-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/alice-sharpe-cycling-medals-cambridge-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "London mayor seeks a second look at live music refusals",
+      "topic": "Cities",
+      "summary": "A new plan could help small places get permission for live music.",
+      "date_published": "2026-12-23T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/london-live-music-licence-review-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/london-live-music-licence-review-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/london-live-music-licence-review-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Patriots beat Kansas City with eight seconds left",
+      "topic": "Sport",
+      "summary": "A late catch gave New England a win in Kansas City.",
+      "date_published": "2026-12-23T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/patriots-devito-henry-final-seconds-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/patriots-devito-henry-final-seconds-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/patriots-devito-henry-final-seconds-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Boats and helicopters move walkers away from a Tasmanian fire",
+      "topic": "World",
+      "summary": "Rescue teams used boats and helicopters after a fire started near a walking path.",
+      "date_published": "2026-12-23T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/tasmania-three-capes-walkers-evacuation-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/tasmania-three-capes-walkers-evacuation-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/tasmania-three-capes-walkers-evacuation-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Traffic pollution falls by half in a study of seven countries",
+      "topic": "Environment",
+      "summary": "Scientists found less of a gas that comes from cars and other vehicles.",
+      "date_published": "2026-12-23T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/traffic-nitrogen-dioxide-seven-countries-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/traffic-nitrogen-dioxide-seven-countries-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/traffic-nitrogen-dioxide-seven-countries-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "California faces unusually high tides over Christmas",
+      "topic": "Weather",
+      "summary": "Very high tides could bring water onto low land in California.",
+      "date_published": "2026-12-23T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/california-bay-high-water-forecast-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/california-bay-high-water-forecast-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/california-bay-high-water-forecast-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Young referees train for the speed of professional football",
+      "topic": "Sport",
+      "summary": "Young football referees in England are working on their fitness.",
+      "date_published": "2026-12-23T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/english-referee-camp-running-feedback-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/english-referee-camp-running-feedback-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/english-referee-camp-running-feedback-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "UK Greens propose hot meals in unused council spaces",
+      "topic": "World",
+      "summary": "The Green party wants to open places where neighbours can eat together.",
+      "date_published": "2026-12-23T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/green-party-community-diners-plan-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/green-party-community-diners-plan-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/green-party-community-diners-plan-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Pebbles reveal a garden at the school of Alexander the Great",
+      "topic": "History",
+      "summary": "A team in Greece found a very old picture under the ground.",
+      "date_published": "2026-12-23T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/mieza-school-pebble-floor-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/mieza-school-pebble-floor-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/mieza-school-pebble-floor-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Umbrellas give birds a voice in a musical about a deaf soldier",
+      "topic": "Culture",
+      "summary": "A show uses umbrellas to make the sound of wings.",
+      "date_published": "2026-12-23T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/private-jones-stage-umbrella-sounds-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/private-jones-stage-umbrella-sounds-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/private-jones-stage-umbrella-sounds-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "Cambridge plans a garden shaped by a drawing from Darwin",
       "topic": "Science",
@@ -119,126 +239,6 @@
         "1": "https://newsbylevels.com/news/sicily-young-residents-rent-study-grants-december-2026/level-1/",
         "2": "https://newsbylevels.com/news/sicily-young-residents-rent-study-grants-december-2026/level-2/",
         "3": "https://newsbylevels.com/news/sicily-young-residents-rent-study-grants-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "How fire helps and threatens giant trees in California",
-      "topic": "Nature",
-      "summary": "A small group of very large trees grows far from others of its kind.",
-      "date_published": "2026-12-21T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/california-giant-sequoia-fire-seeds-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/california-giant-sequoia-fire-seeds-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/california-giant-sequoia-fire-seeds-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A large study asks when having a partner matters for happiness",
-      "topic": "Science",
-      "summary": "Researchers wanted to learn how adults felt about their lives.",
-      "date_published": "2026-12-21T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/life-satisfaction-partner-study-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/life-satisfaction-partner-study-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/life-satisfaction-partner-study-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Pilot dispute leads to holiday flight cancellations in Australia",
-      "topic": "Transport",
-      "summary": "Some Australian passengers face a problem over Christmas.",
-      "date_published": "2026-12-21T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/qantaslink-pilots-holiday-flights-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/qantaslink-pilots-holiday-flights-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/qantaslink-pilots-holiday-flights-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Sydney chosen for the 2027 Earthshot Prize",
-      "topic": "Environment",
-      "summary": "An Australian city will host an event next year.",
-      "date_published": "2026-12-21T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/sydney-earthshot-prize-host-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/sydney-earthshot-prize-host-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/sydney-earthshot-prize-host-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "US Senate backs new rules for college sport",
-      "topic": "Education",
-      "summary": "Members of the US Senate voted on a plan for students who play sports.",
-      "date_published": "2026-12-21T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/us-senate-college-sport-vote-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/us-senate-college-sport-vote-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/us-senate-college-sport-vote-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Coaches offer a way across Britain during rail works",
-      "topic": "Travel",
-      "summary": "Some train journeys will be difficult over Christmas.",
-      "date_published": "2026-12-21T13:00:04+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/britain-christmas-coach-services-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/britain-christmas-coach-services-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/britain-christmas-coach-services-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A club in Busan puts dancing rules in the spotlight",
-      "topic": "Asia",
-      "summary": "A club opened its doors again with a change for visitors.",
-      "date_published": "2026-12-21T13:00:04+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/busan-music-club-dance-rules-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/busan-music-club-dance-rules-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/busan-music-club-dance-rules-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Molly Picklum takes a second straight world surfing title",
-      "topic": "Sport",
-      "summary": "Two surfers met in a final at Pipeline.",
-      "date_published": "2026-12-21T13:00:04+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/picklum-moore-pipeline-surfing-final-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/picklum-moore-pipeline-surfing-final-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/picklum-moore-pipeline-surfing-final-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Old photographs show British streets before cars took over",
-      "topic": "Culture",
-      "summary": "Old pictures reveal a different kind of town centre.",
-      "date_published": "2026-12-21T13:00:04+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/rosing-photos-somerset-exhibition-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/rosing-photos-somerset-exhibition-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/rosing-photos-somerset-exhibition-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Pine rings reveal two millennia of Tasmanian summers",
-      "topic": "Climate",
-      "summary": "Researchers look inside old trees in Tasmania.",
-      "date_published": "2026-12-21T13:00:04+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/tasmania-pine-rings-summer-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/tasmania-pine-rings-summer-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/tasmania-pine-rings-summer-december-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
