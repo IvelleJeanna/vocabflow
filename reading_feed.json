@@ -1,7 +1,127 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-26T07:16:20Z",
+  "generated_at": "2026-12-27T07:12:42Z",
   "items": [
+    {
+      "title": "Lake Huron sailors look back on eight hours of high winds",
+      "topic": "Sport",
+      "summary": "Strong winds made many sailors stop racing on Lake Huron.",
+      "date_published": "2026-12-26T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/lake-huron-sailing-wind-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/lake-huron-sailing-wind-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/lake-huron-sailing-wind-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "New York extends its pause on large data centres",
+      "topic": "Technology",
+      "summary": "Some new data centres must wait until the end of 2027.",
+      "date_published": "2026-12-26T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/new-york-data-centre-pause-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/new-york-data-centre-pause-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/new-york-data-centre-pause-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Rio carnival musicians give British rock a Brazilian beat",
+      "topic": "Culture",
+      "summary": "Drummers in Brazil play a British rock song in a different way.",
+      "date_published": "2026-12-26T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/rio-carnival-rock-drums-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/rio-carnival-rock-drums-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/rio-carnival-rock-drums-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A free map lets players fly over Melbourne and follow live trams",
+      "topic": "Technology",
+      "summary": "Players can visit an Australian city on a computer.",
+      "date_published": "2026-12-26T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/second-melbourne-map-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/second-melbourne-map-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/second-melbourne-map-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Starliner could fly again without astronauts in January",
+      "topic": "Science",
+      "summary": "Boeing plans to test its space capsule again.",
+      "date_published": "2026-12-26T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/starliner-empty-test-flight-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/starliner-empty-test-flight-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/starliner-empty-test-flight-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Snow follows a heatwave in the Australian mountains",
+      "topic": "Environment",
+      "summary": "Snow fell in part of Australia on December 24.",
+      "date_published": "2026-12-26T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/australia-summer-snow-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/australia-summer-snow-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/australia-summer-snow-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Italian town prepares to vote on rights for bees",
+      "topic": "World",
+      "summary": "A town council will vote on a plan to help bees.",
+      "date_published": "2026-12-26T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/italy-bees-council-vote-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/italy-bees-council-vote-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/italy-bees-council-vote-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A floating drone uses light to tackle algae in Ohio",
+      "topic": "Technology",
+      "summary": "A small machine helps workers care for a pond in Ohio.",
+      "date_published": "2026-12-26T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/ohio-pond-drone-light-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/ohio-pond-drone-light-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/ohio-pond-drone-light-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Forest cameras follow a white panda into adulthood",
+      "topic": "Science",
+      "summary": "New pictures show a rare adult panda in China.",
+      "date_published": "2026-12-26T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/sichuan-white-panda-cameras-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/sichuan-white-panda-cameras-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/sichuan-white-panda-cameras-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Who feels comfortable around smart glasses in Britain?",
+      "topic": "Technology",
+      "summary": "Six in ten people in a British survey felt uneasy around smart glasses.",
+      "date_published": "2026-12-26T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/smart-glasses-britain-poll-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/smart-glasses-britain-poll-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/smart-glasses-britain-poll-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "A tiny call revealed a hidden penguin chick in Antarctica",
       "topic": "Science",
@@ -119,126 +239,6 @@
         "1": "https://newsbylevels.com/news/oxford-archive-bot-traffic-december-2026/level-1/",
         "2": "https://newsbylevels.com/news/oxford-archive-bot-traffic-december-2026/level-2/",
         "3": "https://newsbylevels.com/news/oxford-archive-bot-traffic-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Two new farmers prepare for Christmas on a Welsh island",
-      "topic": "Work",
-      "summary": "A boat is the only way to reach their new home.",
-      "date_published": "2026-12-24T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/enlli-island-farm-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/enlli-island-farm-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/enlli-island-farm-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Sam Kerr signs for Chelsea again after six months away",
-      "topic": "Sport",
-      "summary": "The football player has a new deal with her old team.",
-      "date_published": "2026-12-24T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/kerr-chelsea-return-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/kerr-chelsea-return-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/kerr-chelsea-return-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Las Vegas gets approval for a new NBA team",
-      "topic": "Sport",
-      "summary": "The team plans to start playing in 2029.",
-      "date_published": "2026-12-24T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/las-vegas-basketball-expansion-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/las-vegas-basketball-expansion-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/las-vegas-basketball-expansion-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Scientists put together a record amount of DNA from mistletoe",
-      "topic": "Science",
-      "summary": "Scientists have put the DNA of mistletoe in order.",
-      "date_published": "2026-12-24T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/mistletoe-dna-assembly-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/mistletoe-dna-assembly-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/mistletoe-dna-assembly-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A small songbird has become much more common in Scotland",
-      "topic": "Nature",
-      "summary": "A bird with a familiar call has spread north.",
-      "date_published": "2026-12-24T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/scotland-chiffchaff-count-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/scotland-chiffchaff-count-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/scotland-chiffchaff-count-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A Botswana earthquake reveals a weak line deep in ancient rock",
-      "topic": "Science",
-      "summary": "A team found a break deep in the rock.",
-      "date_published": "2026-12-24T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/botswana-earthquake-deep-rock-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/botswana-earthquake-deep-rock-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/botswana-earthquake-deep-rock-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Gobowen faces the loss of a station café and ticket office",
-      "topic": "Transport",
-      "summary": "One building is home to several services.",
-      "date_published": "2026-12-24T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/gobowen-ticket-office-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/gobowen-ticket-office-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/gobowen-ticket-office-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A Scottish town puts its own wind turbine to work",
-      "topic": "Energy",
-      "summary": "A machine on a hill can earn money for local people.",
-      "date_published": "2026-12-24T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/kilbirnie-community-wind-turbine-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/kilbirnie-community-wind-turbine-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/kilbirnie-community-wind-turbine-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Spain will miss Eurovision for a second year",
-      "topic": "Culture",
-      "summary": "Spain will miss Eurovision again in 2027.",
-      "date_published": "2026-12-24T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/spain-eurovision-broadcast-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/spain-eurovision-broadcast-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/spain-eurovision-broadcast-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Jake Fraser-McGurk sets a cricket record in Sydney",
-      "topic": "Sport",
-      "summary": "Melbourne won a game in Sydney on Tuesday.",
-      "date_published": "2026-12-24T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/sydney-cricket-fast-century-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/sydney-cricket-fast-century-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/sydney-cricket-fast-century-december-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
