@@ -1,7 +1,127 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-27T07:12:42Z",
+  "generated_at": "2026-12-28T08:05:06Z",
   "items": [
+    {
+      "title": "Rare Italian deer raise young in a new forest",
+      "topic": "Environment",
+      "summary": "A young deer was born in a forest far from its mother's old home.",
+      "date_published": "2026-12-27T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/mesola-deer-calabria-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/mesola-deer-calabria-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/mesola-deer-calabria-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Beauty brands turn to older women online",
+      "topic": "Culture",
+      "summary": "Older women share their ideas about clothes and skin care online.",
+      "date_published": "2026-12-27T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/older-creators-fashion-brands-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/older-creators-fashion-brands-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/older-creators-fashion-brands-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "China looks to childcare as births fall",
+      "topic": "World",
+      "summary": "A hospital in China helps families care for very young children.",
+      "date_published": "2026-12-27T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/shenzhen-childcare-costs-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/shenzhen-childcare-costs-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/shenzhen-childcare-costs-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Poll finds doubts about companies building artificial intelligence",
+      "topic": "Technology",
+      "summary": "People in six countries answered questions about artificial intelligence.",
+      "date_published": "2026-12-27T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/six-country-ai-confidence-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/six-country-ai-confidence-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/six-country-ai-confidence-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Builders say water delays affect plans for 67,000 homes",
+      "topic": "Business",
+      "summary": "Builders say some new homes need better water connections.",
+      "date_published": "2026-12-27T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/water-connections-housing-delays-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/water-connections-housing-delays-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/water-connections-housing-delays-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Two romance bookshops find readers in one English town",
+      "topic": "Culture",
+      "summary": "Readers can visit two new bookshops in one town.",
+      "date_published": "2026-12-27T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/cirencester-romance-bookshops-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/cirencester-romance-bookshops-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/cirencester-romance-bookshops-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Stargazers want to protect dark skies in Scotland",
+      "topic": "Science",
+      "summary": "People in Scotland want to keep the night sky dark.",
+      "date_published": "2026-12-27T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/highlands-night-sky-plan-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/highlands-night-sky-plan-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/highlands-night-sky-plan-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Pickle juice finds a place in British drinks glasses",
+      "topic": "Business",
+      "summary": "Some people in Britain want a drink with less of a sweet taste.",
+      "date_published": "2026-12-27T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/pickle-drinks-waitrose-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/pickle-drinks-waitrose-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/pickle-drinks-waitrose-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Women take the wheel on Indian forest tours",
+      "topic": "World",
+      "summary": "A woman from a nearby village takes visitors into a forest in India.",
+      "date_published": "2026-12-27T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/satpura-women-safari-drivers-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/satpura-women-safari-drivers-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/satpura-women-safari-drivers-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Tribeca Loyal leads yachts out of Sydney Harbour",
+      "topic": "Sport",
+      "summary": "Sailing teams set off from Sydney for Hobart.",
+      "date_published": "2026-12-27T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/sydney-hobart-opening-fleet-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/sydney-hobart-opening-fleet-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/sydney-hobart-opening-fleet-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "Lake Huron sailors look back on eight hours of high winds",
       "topic": "Sport",
@@ -119,126 +239,6 @@
         "1": "https://newsbylevels.com/news/smart-glasses-britain-poll-december-2026/level-1/",
         "2": "https://newsbylevels.com/news/smart-glasses-britain-poll-december-2026/level-2/",
         "3": "https://newsbylevels.com/news/smart-glasses-britain-poll-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A tiny call revealed a hidden penguin chick in Antarctica",
-      "topic": "Science",
-      "summary": "A scientist heard a baby bird among many big penguins.",
-      "date_published": "2026-12-25T19:00:03+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/antarctic-penguin-chick-call-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/antarctic-penguin-chick-call-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/antarctic-penguin-chick-call-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Brighton plan a stadium closer to home for their women’s team",
-      "topic": "Sport",
-      "summary": "Brighton want a new place for their women to play football.",
-      "date_published": "2026-12-25T19:00:03+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/brighton-women-stadium-plan-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/brighton-women-stadium-plan-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/brighton-women-stadium-plan-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Carlsen heads into a weekend of fast chess in Istanbul",
-      "topic": "Sport",
-      "summary": "More than 200 players are due to meet in Türkiye.",
-      "date_published": "2026-12-25T19:00:03+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/istanbul-chess-clock-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/istanbul-chess-clock-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/istanbul-chess-clock-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Could the air under the snow drive lemmings outside?",
-      "topic": "Science",
-      "summary": "A team in Norway is looking for an answer under the snow.",
-      "date_published": "2026-12-25T19:00:03+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/norway-lemming-snow-air-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/norway-lemming-snow-air-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/norway-lemming-snow-air-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Norwich store finds a place for local shops under one roof",
-      "topic": "Business",
-      "summary": "A big store in Norwich sells local goods and hosts events.",
-      "date_published": "2026-12-25T19:00:03+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/norwich-jarrolds-local-shops-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/norwich-jarrolds-local-shops-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/norwich-jarrolds-local-shops-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Rescuers bring 26 workers out of a flooded mine in Bolivia",
-      "topic": "World",
-      "summary": "A team helped workers get out after a flood.",
-      "date_published": "2026-12-25T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/bolivia-mine-flood-rescue-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/bolivia-mine-flood-rescue-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/bolivia-mine-flood-rescue-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A Devon valley could become a rainforest again",
-      "topic": "Environment",
-      "summary": "A group needs money to buy land for trees.",
-      "date_published": "2026-12-25T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/exmoor-rainforest-appeal-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/exmoor-rainforest-appeal-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/exmoor-rainforest-appeal-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Young music fans seek out tape players in Manchester",
-      "topic": "Culture",
-      "summary": "A music shop sells old ways to hear music.",
-      "date_published": "2026-12-25T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/manchester-cassette-players-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/manchester-cassette-players-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/manchester-cassette-players-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Two penalties change the course of the Saudi Super Cup final",
-      "topic": "Sport",
-      "summary": "Three players scored for the winning team.",
-      "date_published": "2026-12-25T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/nassr-super-cup-final-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/nassr-super-cup-final-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/nassr-super-cup-final-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Automated visits put pressure on open archives",
-      "topic": "Technology",
-      "summary": "A machine can ask a website for many pages very quickly.",
-      "date_published": "2026-12-25T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/oxford-archive-bot-traffic-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/oxford-archive-bot-traffic-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/oxford-archive-bot-traffic-december-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
