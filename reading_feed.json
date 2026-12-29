@@ -1,7 +1,127 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-28T08:05:06Z",
+  "generated_at": "2026-12-29T08:19:19Z",
   "items": [
+    {
+      "title": "A quiet afternoon changes the picture for British shops",
+      "topic": "Business",
+      "summary": "The morning and afternoon were very different for shops in Britain.",
+      "date_published": "2026-12-28T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/boxing-day-shopper-count-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/boxing-day-shopper-count-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/boxing-day-shopper-count-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "British builders face a race to pass on their skills",
+      "topic": "Business",
+      "summary": "Older workers can show young people how to do a job.",
+      "date_published": "2026-12-28T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/construction-apprentices-skills-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/construction-apprentices-skills-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/construction-apprentices-skills-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "European officials plan new rules on space for mother pigs",
+      "topic": "World",
+      "summary": "A plan in Europe could give farm animals more space to move.",
+      "date_published": "2026-12-28T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/europe-farm-pens-proposal-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/europe-farm-pens-proposal-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/europe-farm-pens-proposal-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "London radio fans want to save equipment hidden above the streets",
+      "topic": "Culture",
+      "summary": "People want to keep old radio equipment in London.",
+      "date_published": "2026-12-28T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/london-rooftop-radio-history-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/london-rooftop-radio-history-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/london-rooftop-radio-history-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A collector tracks down paintings of an English town",
+      "topic": "Culture",
+      "summary": "A man put up a big sign to help him find more pictures.",
+      "date_published": "2026-12-28T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/wigan-painter-collection-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/wigan-painter-collection-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/wigan-painter-collection-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Vinyl records gain ground on CDs in Britain",
+      "topic": "Culture",
+      "summary": "Shops in Britain are selling more music on big black discs.",
+      "date_published": "2026-12-28T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/britain-record-sales-forecast-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/britain-record-sales-forecast-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/britain-record-sales-forecast-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A turtle dove in Kent travels miles to eat",
+      "topic": "Science",
+      "summary": "One bird makes a long trip on many days.",
+      "date_published": "2026-12-28T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/kent-turtle-dove-journeys-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/kent-turtle-dove-journeys-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/kent-turtle-dove-journeys-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Two rail companies must find room in a London workshop",
+      "topic": "World",
+      "summary": "Workers in London have a long way to go inside one building.",
+      "date_published": "2026-12-28T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/london-train-workshop-space-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/london-train-workshop-space-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/london-train-workshop-space-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Australia take three wickets late on the second day in Melbourne",
+      "topic": "Sport",
+      "summary": "Australia had a better end to the second day of a cricket game.",
+      "date_published": "2026-12-28T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/melbourne-cricket-second-day-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/melbourne-cricket-second-day-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/melbourne-cricket-second-day-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Five Australian towns face a decision about their pools",
+      "topic": "World",
+      "summary": "Small towns in Australia need money to look after their pools.",
+      "date_published": "2026-12-28T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/victoria-five-pools-review-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/victoria-five-pools-review-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/victoria-five-pools-review-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "Rare Italian deer raise young in a new forest",
       "topic": "Environment",
@@ -119,126 +239,6 @@
         "1": "https://newsbylevels.com/news/sydney-hobart-opening-fleet-december-2026/level-1/",
         "2": "https://newsbylevels.com/news/sydney-hobart-opening-fleet-december-2026/level-2/",
         "3": "https://newsbylevels.com/news/sydney-hobart-opening-fleet-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Lake Huron sailors look back on eight hours of high winds",
-      "topic": "Sport",
-      "summary": "Strong winds made many sailors stop racing on Lake Huron.",
-      "date_published": "2026-12-26T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/lake-huron-sailing-wind-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/lake-huron-sailing-wind-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/lake-huron-sailing-wind-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "New York extends its pause on large data centres",
-      "topic": "Technology",
-      "summary": "Some new data centres must wait until the end of 2027.",
-      "date_published": "2026-12-26T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/new-york-data-centre-pause-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/new-york-data-centre-pause-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/new-york-data-centre-pause-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Rio carnival musicians give British rock a Brazilian beat",
-      "topic": "Culture",
-      "summary": "Drummers in Brazil play a British rock song in a different way.",
-      "date_published": "2026-12-26T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/rio-carnival-rock-drums-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/rio-carnival-rock-drums-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/rio-carnival-rock-drums-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A free map lets players fly over Melbourne and follow live trams",
-      "topic": "Technology",
-      "summary": "Players can visit an Australian city on a computer.",
-      "date_published": "2026-12-26T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/second-melbourne-map-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/second-melbourne-map-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/second-melbourne-map-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Starliner could fly again without astronauts in January",
-      "topic": "Science",
-      "summary": "Boeing plans to test its space capsule again.",
-      "date_published": "2026-12-26T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/starliner-empty-test-flight-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/starliner-empty-test-flight-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/starliner-empty-test-flight-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Snow follows a heatwave in the Australian mountains",
-      "topic": "Environment",
-      "summary": "Snow fell in part of Australia on December 24.",
-      "date_published": "2026-12-26T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/australia-summer-snow-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/australia-summer-snow-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/australia-summer-snow-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Italian town prepares to vote on rights for bees",
-      "topic": "World",
-      "summary": "A town council will vote on a plan to help bees.",
-      "date_published": "2026-12-26T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/italy-bees-council-vote-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/italy-bees-council-vote-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/italy-bees-council-vote-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A floating drone uses light to tackle algae in Ohio",
-      "topic": "Technology",
-      "summary": "A small machine helps workers care for a pond in Ohio.",
-      "date_published": "2026-12-26T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/ohio-pond-drone-light-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/ohio-pond-drone-light-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/ohio-pond-drone-light-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Forest cameras follow a white panda into adulthood",
-      "topic": "Science",
-      "summary": "New pictures show a rare adult panda in China.",
-      "date_published": "2026-12-26T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/sichuan-white-panda-cameras-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/sichuan-white-panda-cameras-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/sichuan-white-panda-cameras-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Who feels comfortable around smart glasses in Britain?",
-      "topic": "Technology",
-      "summary": "Six in ten people in a British survey felt uneasy around smart glasses.",
-      "date_published": "2026-12-26T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/smart-glasses-britain-poll-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/smart-glasses-britain-poll-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/smart-glasses-britain-poll-december-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
