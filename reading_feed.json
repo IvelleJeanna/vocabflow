@@ -1,7 +1,247 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2026-12-31T07:58:15Z",
+  "generated_at": "2027-01-01T08:16:36Z",
   "items": [
+    {
+      "title": "An Atlanta singer brings the sound of a club into her bedroom",
+      "topic": "Culture",
+      "summary": "A young singer made music for a big room in a small one.",
+      "date_published": "2026-12-31T23:24:11+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/atlanta-singer-lovestruck-bedroom-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/atlanta-singer-lovestruck-bedroom-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/atlanta-singer-lovestruck-bedroom-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "London shares finish the year up 10.3 per cent",
+      "topic": "Business",
+      "summary": "One number helps people follow the price of shares in big companies.",
+      "date_published": "2026-12-31T23:24:10+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/london-share-index-year-end-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/london-share-index-year-end-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/london-share-index-year-end-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "How far can scientists hear a signal like ours?",
+      "topic": "Science",
+      "summary": "Scientists are looking for signals from other worlds.",
+      "date_published": "2026-12-31T23:24:08+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/radio-telescope-search-distant-stars-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/radio-telescope-search-distant-stars-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/radio-telescope-search-distant-stars-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "JJ Gabriel agrees to join the Real Madrid academy",
+      "topic": "Sports",
+      "summary": "JJ Gabriel has agreed to move to a new football school in Spain.",
+      "date_published": "2026-12-31T23:24:06+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/gabriel-madrid-academy-move-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/gabriel-madrid-academy-move-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/gabriel-madrid-academy-move-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "BT drops charges for calls from most of its phone boxes",
+      "topic": "Technology",
+      "summary": "Most BT boxes in the UK now work without coins.",
+      "date_published": "2026-12-31T23:24:04+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/british-phone-box-free-calls-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/british-phone-box-free-calls-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/british-phone-box-free-calls-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A growing pile of old batteries challenges recycling teams",
+      "topic": "Environment",
+      "summary": "A small battery can be hard to see inside a broken toy.",
+      "date_published": "2026-12-30T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/battery-waste-global-estimate-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/battery-waste-global-estimate-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/battery-waste-global-estimate-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Britain adds more places to charge cars as growth slows",
+      "topic": "Transport",
+      "summary": "Britain has more public chargers than a year ago.",
+      "date_published": "2026-12-30T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/british-public-chargers-growth-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/british-public-chargers-growth-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/british-public-chargers-growth-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A clock problem could change what British viewers see on screen",
+      "topic": "Technology",
+      "summary": "Some television sets may have trouble showing a list of programmes in the future.",
+      "date_published": "2026-12-30T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/television-guide-clock-2038-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/television-guide-clock-2038-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/television-guide-clock-2038-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Vatican photos introduce a puppy called Max",
+      "topic": "World",
+      "summary": "New pictures show a young dog at the Vatican.",
+      "date_published": "2026-12-30T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/vatican-garden-puppy-max-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/vatican-garden-puppy-max-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/vatican-garden-puppy-max-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Twelve grapes bring a taste of home to a family celebration",
+      "topic": "Culture",
+      "summary": "One family has a special way to start a new year.",
+      "date_published": "2026-12-30T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/venezuelan-new-year-grapes-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/venezuelan-new-year-grapes-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/venezuelan-new-year-grapes-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A second run brings Mikaela Shiffrin another win in Austria",
+      "topic": "Sports",
+      "summary": "The fastest skier on the first run did not win the race.",
+      "date_published": "2026-12-30T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/austria-slalom-two-runs-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/austria-slalom-two-runs-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/austria-slalom-two-runs-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "What readers remember after a crime story ends",
+      "topic": "Culture",
+      "summary": "Some readers remember the people in a book best.",
+      "date_published": "2026-12-30T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/crime-novels-reader-interviews-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/crime-novels-reader-interviews-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/crime-novels-reader-interviews-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A very small waterfall gets very big reviews in Manchester",
+      "topic": "Travel",
+      "summary": "Some visitors to Manchester did not see what they expected.",
+      "date_published": "2026-12-30T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/manchester-waterfall-map-reviews-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/manchester-waterfall-map-reviews-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/manchester-waterfall-map-reviews-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Two astronauts finish a repair outside the space station",
+      "topic": "Space",
+      "summary": "Two people went outside their home in space to fix a problem.",
+      "date_published": "2026-12-30T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/orbit-station-cooling-repair-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/orbit-station-cooling-repair-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/orbit-station-cooling-repair-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Small tracks tell a story on the banks of the River Wey",
+      "topic": "Nature",
+      "summary": "A line of tiny marks shows that a small animal is back.",
+      "date_published": "2026-12-30T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/river-wey-vole-tracks-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/river-wey-vole-tracks-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/river-wey-vole-tracks-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Bing Crosby returns to the top of the American album chart",
+      "topic": "Culture",
+      "summary": "Many people in America are listening to the same singer this winter.",
+      "date_published": "2026-12-29T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/crosby-american-album-chart-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/crosby-american-album-chart-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/crosby-american-album-chart-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "How two ponds help a football club care for its pitch",
+      "topic": "Sport",
+      "summary": "An English football ground keeps water for days when the grass needs it.",
+      "date_published": "2026-12-29T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/football-stadium-rainwater-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/football-stadium-rainwater-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/football-stadium-rainwater-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A moth brings a surprise in a difficult year for wildlife",
+      "topic": "Science",
+      "summary": "A small visitor stayed in one place above flowers this year.",
+      "date_published": "2026-12-29T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/garden-moths-weather-review-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/garden-moths-weather-review-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/garden-moths-weather-review-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Why villagers hang toast in apple trees in winter",
+      "topic": "Culture",
+      "summary": "People in England have a special way to wish for more apples.",
+      "date_published": "2026-12-29T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/kent-winter-orchard-tradition-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/kent-winter-orchard-tradition-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/kent-winter-orchard-tradition-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Campaigners call for paid nature jobs for young people in Britain",
+      "topic": "Business",
+      "summary": "A group in Britain wants more young people to get paid work near home.",
+      "date_published": "2026-12-29T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/nature-jobs-youth-proposal-december-2026/level-1/",
+        "2": "https://newsbylevels.com/news/nature-jobs-youth-proposal-december-2026/level-2/",
+        "3": "https://newsbylevels.com/news/nature-jobs-youth-proposal-december-2026/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "Wilbur and Orville Wright: The First Airplane",
       "topic": "VOA Learning English",
@@ -195,7 +435,5 @@
       "source_name": "VOA Learning English — Education"
     }
   ],
-  "warnings": [
-    "News by Levels: <urlopen error [Errno 101] Network is unreachable>"
-  ]
+  "warnings": []
 }
