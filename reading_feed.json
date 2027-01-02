@@ -1,7 +1,127 @@
 {
   "source": "News by Levels public API and VOA Learning English RSS feeds",
-  "generated_at": "2027-01-01T08:16:36Z",
+  "generated_at": "2027-01-02T07:44:28Z",
   "items": [
+    {
+      "title": "Flamingos are back in Florida and the search for nests is on",
+      "topic": "Nature",
+      "summary": "People want to know if flamingos have young birds there too.",
+      "date_published": "2027-01-01T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/florida-flamingos-nesting-search-january-2027/level-1/",
+        "2": "https://newsbylevels.com/news/florida-flamingos-nesting-search-january-2027/level-2/",
+        "3": "https://newsbylevels.com/news/florida-flamingos-nesting-search-january-2027/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Beau Greaves reflects on a first for women in darts",
+      "topic": "Sports",
+      "summary": "A player who started at ten has set a new record.",
+      "date_published": "2027-01-01T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/greaves-darts-last-sixteen-january-2027/level-1/",
+        "2": "https://newsbylevels.com/news/greaves-darts-last-sixteen-january-2027/level-2/",
+        "3": "https://newsbylevels.com/news/greaves-darts-last-sixteen-january-2027/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "How an animal picture reaches a shop before a shirt exists",
+      "topic": "Technology",
+      "summary": "A shop can show a shirt before it makes one.",
+      "date_published": "2027-01-01T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/online-animal-shirts-orders-january-2027/level-1/",
+        "2": "https://newsbylevels.com/news/online-animal-shirts-orders-january-2027/level-2/",
+        "3": "https://newsbylevels.com/news/online-animal-shirts-orders-january-2027/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "How former farms became national parks in Patagonia",
+      "topic": "Environment",
+      "summary": "Two people helped turn farms into parks in South America.",
+      "date_published": "2027-01-01T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/patagonia-farms-national-parks-january-2027/level-1/",
+        "2": "https://newsbylevels.com/news/patagonia-farms-national-parks-january-2027/level-2/",
+        "3": "https://newsbylevels.com/news/patagonia-farms-national-parks-january-2027/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Scientists test how rain and farm chemicals affect rock dust",
+      "topic": "Science",
+      "summary": "Scientists are testing an idea in farm fields.",
+      "date_published": "2027-01-01T19:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/rock-dust-rain-field-trials-january-2027/level-1/",
+        "2": "https://newsbylevels.com/news/rock-dust-rain-field-trials-january-2027/level-2/",
+        "3": "https://newsbylevels.com/news/rock-dust-rain-field-trials-january-2027/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Elizabeth Debicki will play Richard II in Stratford",
+      "topic": "Culture",
+      "summary": "Elizabeth Debicki has a new role in England.",
+      "date_published": "2027-01-01T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/debicki-richard-stratford-january-2027/level-1/",
+        "2": "https://newsbylevels.com/news/debicki-richard-stratford-january-2027/level-2/",
+        "3": "https://newsbylevels.com/news/debicki-richard-stratford-january-2027/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Max Dowman signs his first professional contract at Arsenal",
+      "topic": "Sports",
+      "summary": "Max Dowman signed a deal on his birthday.",
+      "date_published": "2027-01-01T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/dowman-first-contract-arsenal-january-2027/level-1/",
+        "2": "https://newsbylevels.com/news/dowman-first-contract-arsenal-january-2027/level-2/",
+        "3": "https://newsbylevels.com/news/dowman-first-contract-arsenal-january-2027/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "A tram route opens a window on Berlin’s island neighbourhood",
+      "topic": "Travel",
+      "summary": "A tram takes people into a part of Berlin with water on every side.",
+      "date_published": "2027-01-01T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/moabit-berlin-tram-water-january-2027/level-1/",
+        "2": "https://newsbylevels.com/news/moabit-berlin-tram-water-january-2027/level-2/",
+        "3": "https://newsbylevels.com/news/moabit-berlin-tram-water-january-2027/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Solar power overtakes wind in Spain by one measure",
+      "topic": "Environment",
+      "summary": "People can make electricity at home with solar panels.",
+      "date_published": "2027-01-01T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/solar-roofs-spain-capacity-january-2027/level-1/",
+        "2": "https://newsbylevels.com/news/solar-roofs-spain-capacity-january-2027/level-2/",
+        "3": "https://newsbylevels.com/news/solar-roofs-spain-capacity-january-2027/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
+    {
+      "title": "Cameras spot wildcat kittens in an English wood",
+      "topic": "Nature",
+      "summary": "Cameras show young wildcats in Somerset.",
+      "date_published": "2027-01-01T13:00:02+03:00",
+      "reading_urls": {
+        "1": "https://newsbylevels.com/news/wildcat-kittens-selwood-january-2027/level-1/",
+        "2": "https://newsbylevels.com/news/wildcat-kittens-selwood-january-2027/level-2/",
+        "3": "https://newsbylevels.com/news/wildcat-kittens-selwood-january-2027/level-3/"
+      },
+      "source_name": "News by Levels"
+    },
     {
       "title": "An Atlanta singer brings the sound of a club into her bedroom",
       "topic": "Culture",
@@ -119,126 +239,6 @@
         "1": "https://newsbylevels.com/news/venezuelan-new-year-grapes-december-2026/level-1/",
         "2": "https://newsbylevels.com/news/venezuelan-new-year-grapes-december-2026/level-2/",
         "3": "https://newsbylevels.com/news/venezuelan-new-year-grapes-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A second run brings Mikaela Shiffrin another win in Austria",
-      "topic": "Sports",
-      "summary": "The fastest skier on the first run did not win the race.",
-      "date_published": "2026-12-30T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/austria-slalom-two-runs-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/austria-slalom-two-runs-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/austria-slalom-two-runs-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "What readers remember after a crime story ends",
-      "topic": "Culture",
-      "summary": "Some readers remember the people in a book best.",
-      "date_published": "2026-12-30T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/crime-novels-reader-interviews-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/crime-novels-reader-interviews-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/crime-novels-reader-interviews-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A very small waterfall gets very big reviews in Manchester",
-      "topic": "Travel",
-      "summary": "Some visitors to Manchester did not see what they expected.",
-      "date_published": "2026-12-30T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/manchester-waterfall-map-reviews-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/manchester-waterfall-map-reviews-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/manchester-waterfall-map-reviews-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Two astronauts finish a repair outside the space station",
-      "topic": "Space",
-      "summary": "Two people went outside their home in space to fix a problem.",
-      "date_published": "2026-12-30T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/orbit-station-cooling-repair-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/orbit-station-cooling-repair-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/orbit-station-cooling-repair-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Small tracks tell a story on the banks of the River Wey",
-      "topic": "Nature",
-      "summary": "A line of tiny marks shows that a small animal is back.",
-      "date_published": "2026-12-30T13:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/river-wey-vole-tracks-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/river-wey-vole-tracks-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/river-wey-vole-tracks-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Bing Crosby returns to the top of the American album chart",
-      "topic": "Culture",
-      "summary": "Many people in America are listening to the same singer this winter.",
-      "date_published": "2026-12-29T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/crosby-american-album-chart-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/crosby-american-album-chart-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/crosby-american-album-chart-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "How two ponds help a football club care for its pitch",
-      "topic": "Sport",
-      "summary": "An English football ground keeps water for days when the grass needs it.",
-      "date_published": "2026-12-29T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/football-stadium-rainwater-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/football-stadium-rainwater-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/football-stadium-rainwater-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "A moth brings a surprise in a difficult year for wildlife",
-      "topic": "Science",
-      "summary": "A small visitor stayed in one place above flowers this year.",
-      "date_published": "2026-12-29T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/garden-moths-weather-review-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/garden-moths-weather-review-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/garden-moths-weather-review-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Why villagers hang toast in apple trees in winter",
-      "topic": "Culture",
-      "summary": "People in England have a special way to wish for more apples.",
-      "date_published": "2026-12-29T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/kent-winter-orchard-tradition-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/kent-winter-orchard-tradition-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/kent-winter-orchard-tradition-december-2026/level-3/"
-      },
-      "source_name": "News by Levels"
-    },
-    {
-      "title": "Campaigners call for paid nature jobs for young people in Britain",
-      "topic": "Business",
-      "summary": "A group in Britain wants more young people to get paid work near home.",
-      "date_published": "2026-12-29T19:00:02+03:00",
-      "reading_urls": {
-        "1": "https://newsbylevels.com/news/nature-jobs-youth-proposal-december-2026/level-1/",
-        "2": "https://newsbylevels.com/news/nature-jobs-youth-proposal-december-2026/level-2/",
-        "3": "https://newsbylevels.com/news/nature-jobs-youth-proposal-december-2026/level-3/"
       },
       "source_name": "News by Levels"
     },
